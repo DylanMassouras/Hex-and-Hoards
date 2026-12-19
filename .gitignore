@@ -1,0 +1,11 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Godotty temporary Windows DLL copies
+/addons/godotty/bin/~libgodotty.windows.x86_64.dll*
+
+# Large source GLB kept out of git (over GitHub's 100 MB limit).
+# The meshes the game uses are in assets/visual/meshes/hex_island_scenery/*.res
+/assets/visual/meshes/hex_island_scenery.glb
+/assets/visual/meshes/hex_island_scenery.glb.import

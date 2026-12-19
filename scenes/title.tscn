@@ -1,0 +1,56 @@
+[gd_scene format=3 uid="uid://m15t4h1sws8p"]
+
+[ext_resource type="Script" uid="uid://cl52es133royj" path="res://scripts/screen_states/title.gd" id="1_4ignj"]
+[ext_resource type="Script" uid="uid://d1ucgeln2j7jv" path="res://scripts/audio/music_player.gd" id="3_music"]
+[ext_resource type="AudioStream" uid="uid://vkw30pg7fvws" path="res://assets/sound/music/MouseRatp.ogg" id="3_track"]
+
+[node name="Title" type="Control" unique_id=48646954]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_4ignj")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=910988034]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -59.0
+offset_top = -64.0
+offset_right = 59.0
+offset_bottom = 64.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(3, 3)
+pivot_offset_ratio = Vector2(0.5, 0.5)
+alignment = 1
+
+[node name="TitleLabel" type="Label" parent="VBoxContainer" unique_id=1492869413]
+layout_mode = 2
+text = "HEX & HOARDS"
+
+[node name="PlayButton" type="Button" parent="VBoxContainer" unique_id=666897549]
+layout_mode = 2
+text = "PLAY"
+
+[node name="InstructionsButton" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+text = "INSTRUCTIONS"
+
+[node name="SettingsButton" type="Button" parent="VBoxContainer" unique_id=1600858494]
+layout_mode = 2
+text = "SETTINGS"
+
+[node name="QuitButton" type="Button" parent="VBoxContainer" unique_id=197226722]
+layout_mode = 2
+text = "QUIT"
+
+[node name="Music" type="AudioStreamPlayer" parent="." unique_id=1712345678]
+process_mode = 3
+stream = ExtResource("3_track")
+script = ExtResource("3_music")

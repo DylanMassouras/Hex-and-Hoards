@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://ccr3remg8qrdo"]
+
+[ext_resource type="CylinderMesh" uid="uid://lkd0ds76nish" path="res://assets/visual/meshes/token_inner.tres" id="1_553j0"]
+[ext_resource type="Script" uid="uid://b7uagd6f4joek" path="res://scripts/tokens/token.gd" id="1_peu64"]
+[ext_resource type="Texture2D" uid="uid://ljsn8b7j8wkw" path="res://assets/visual/sprites/icon.svg" id="3_1qvq8"]
+
+[sub_resource type="TorusMesh" id="TorusMesh_bd72f"]
+outer_radius = 0.8
+rings = 6
+ring_segments = 12
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_peu64"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_0gr88"]
+height = 0.3
+radius = 0.64
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1qvq8"]
+
+[node name="Token" type="Area3D" unique_id=734169458]
+script = ExtResource("1_peu64")
+token_clearance = 0.5
+move_speed = 0.1
+
+[node name="OuterMesh" type="MeshInstance3D" parent="." unique_id=489199359]
+mesh = SubResource("TorusMesh_bd72f")
+surface_material_override/0 = SubResource("StandardMaterial3D_peu64")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1340344630]
+shape = SubResource("CylinderShape3D_0gr88")
+
+[node name="InnerMesh" type="MeshInstance3D" parent="." unique_id=405350666]
+mesh = ExtResource("1_553j0")
+surface_material_override/0 = SubResource("StandardMaterial3D_1qvq8")
+
+[node name="Image" type="Sprite3D" parent="." unique_id=526591152]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0.10060531, 0)
+texture = ExtResource("3_1qvq8")

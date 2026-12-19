@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://d36gaowxd1c0a"]
+
+[resource]
+resource_name = "HexOrange"
+cull_mode = 2
+vertex_color_use_as_albedo = true
+albedo_color = Color(0.98669523, 0, 0.15170372, 1)
+roughness = 0.5

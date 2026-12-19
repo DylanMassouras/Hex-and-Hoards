@@ -1,0 +1,90 @@
+[gd_scene format=3 uid="uid://dhf407rf7r40p"]
+
+[ext_resource type="Script" uid="uid://clc8aktlb2eo" path="res://scripts/cards/card.gd" id="1_card"]
+[ext_resource type="Script" uid="uid://due4nk58fms2j" path="res://scripts/cards/pattern_view.gd" id="2_pattern"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_card"]
+content_margin_left = 14.0
+content_margin_top = 12.0
+content_margin_right = 14.0
+content_margin_bottom = 12.0
+bg_color = Color(0.980392, 0.827451, 0.537255, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.42, 0.21, 0.06, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+shadow_color = Color(0, 0, 0, 0.35)
+shadow_size = 8
+shadow_offset = Vector2(0, 4)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pattern"]
+bg_color = Color(0.980392, 0.827451, 0.537255, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.42, 0.21, 0.06, 0.55)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[node name="Card" type="PanelContainer" unique_id=74793640]
+custom_minimum_size = Vector2(220, 300)
+offset_right = 220.0
+offset_bottom = 300.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_card")
+script = ExtResource("1_card")
+
+[node name="Content" type="VBoxContainer" parent="." unique_id=1726865234]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Header" type="HBoxContainer" parent="Content" unique_id=1809039915]
+layout_mode = 2
+
+[node name="CardName" type="Label" parent="Content/Header" unique_id=882129834]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.22, 0.11, 0.04, 1)
+theme_override_font_sizes/font_size = 16
+
+[node name="PatternFrame" type="PanelContainer" parent="Content" unique_id=1435033096]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_pattern")
+
+[node name="Pattern" type="Control" parent="Content/PatternFrame" unique_id=798285280]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 170)
+layout_mode = 2
+size_flags_vertical = 3
+mouse_filter = 2
+script = ExtResource("2_pattern")
+
+[node name="Footer" type="HBoxContainer" parent="Content" unique_id=1715131728]
+layout_mode = 2
+
+[node name="DamageCaption" type="Label" parent="Content/Footer" unique_id=577785103]
+layout_mode = 2
+size_flags_vertical = 8
+theme_override_colors/font_color = Color(0.32, 0.16, 0.05, 1)
+theme_override_font_sizes/font_size = 11
+text = "DAMAGE"
+
+[node name="Spacer" type="Control" parent="Content/Footer" unique_id=774457441]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Damage" type="Label" parent="Content/Footer" unique_id=1789547253]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.48, 0.12, 0.04, 1)
+theme_override_font_sizes/font_size = 26
+vertical_alignment = 1

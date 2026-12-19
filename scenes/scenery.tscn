@@ -1,0 +1,2178 @@
+[gd_scene format=3 uid="uid://c5vgv5qmrsskq"]
+
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/GrassPatch_001.res" id="1_182g4"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/GrassPatch_002.res" id="2_3j3pm"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/GrassPatch_003.res" id="3_pl2wq"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/GrassPatch_004.res" id="4_bwtvl"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/GrassPatch_005.res" id="5_x2hq6"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/GrassPatch_006.res" id="6_adle7"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/GrassPatch_007.res" id="7_ym0rb"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/GrassPatch_008.res" id="8_vfkb2"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/GrassPatch_009.res" id="9_ev40b"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WatchTowerBase_001.res" id="10_3pr3d"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WatchTowerBase_002.res" id="11_qoks0"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WatchTowerCap_001.res" id="12_gnc1m"]
+[ext_resource type="Material" uid="uid://u5rikm6scu16" path="res://assets/visual/materials/KeepBrick.tres" id="13_5h4fh"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WatchTowerCap_002.res" id="13_pt5v0"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WatchTowerBase_003.res" id="14_34frn"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WatchTowerCap_003.res" id="15_1efh2"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WatchTowerBase_004.res" id="16_haqfu"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WatchTowerCap_004.res" id="17_rfdco"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/GrassPatch_010.res" id="18_cfogy"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WatchTowerBase_005.res" id="19_pqj6w"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WatchTowerCap_005.res" id="20_gicwx"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WatchTowerBase_006.res" id="21_e3i5t"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WatchTowerCap_006.res" id="22_8vmsy"]
+[ext_resource type="Material" uid="uid://cvoiypa4c0p8t" path="res://assets/visual/materials/HexStone.tres" id="22_wufuq"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/PineSapling_001.res" id="23_vvm3m"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/PineSapling_002.res" id="24_ugudd"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/PineSapling_003.res" id="25_uy8cd"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/PineSapling_004.res" id="26_8tmhx"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/PineSapling_005.res" id="27_clslu"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/PineSapling_006.res" id="28_tidhr"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/PineSapling_007.res" id="29_ky7e0"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/PineSapling_008.res" id="30_htuyl"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/PineSapling_009.res" id="31_ns2vq"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/PineSapling_010.res" id="32_akjy7"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/PineSapling_011.res" id="33_n30wv"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/RedRoofCone.res" id="34_7vk0y"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/BrickBlock_001.res" id="35_wc5dk"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/BrickBlock_002.res" id="36_fmt1b"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodCrate_001.res" id="37_2u0uu"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/RoofPanel_001.res" id="38_ufn25"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/RoofPanel_002.res" id="39_qwucc"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/BrickBlock_003.res" id="40_rybj4"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodBeam_001.res" id="41_v3epc"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodBeam_002.res" id="42_kulqo"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/RoofPanel_003.res" id="43_5njud"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodCrate_002.res" id="44_x0be3"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodBeam_003.res" id="45_v3hfo"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodBeam_004.res" id="46_mja5l"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodBeam_005.res" id="47_22qbf"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodBeam_006.res" id="48_yg2tp"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/RedBarn.res" id="49_ahuby"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodBeam_007.res" id="50_ylh12"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodBeam_008.res" id="51_khx2t"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodBeam_009.res" id="52_rhx7w"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodBeam_010.res" id="53_55ipl"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodBeam_011.res" id="54_6k5fi"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodBeam_012.res" id="55_rp8j0"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/TimberBeam_001.res" id="56_6xwf6"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodBeam_013.res" id="57_bk3uo"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodBeam_014.res" id="58_ynhp0"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodBeam_015.res" id="59_nwxce"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodBeam_016.res" id="60_7fd2h"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodBeam_017.res" id="61_567dv"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/BrickBlock_004.res" id="62_rbo03"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodPost_002.res" id="63_o7dpj"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/TimberBeam_002.res" id="64_drsll"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodBeam_018.res" id="65_tdkdh"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/TimberBeam_003.res" id="66_7o8fn"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/RoofPanel_004.res" id="67_q050k"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodBeam_019.res" id="68_6nfdo"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodBeam_020.res" id="69_d3vfs"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodBeam_021.res" id="70_68o8a"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/TimberBeam_004.res" id="71_3x4og"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/BrickBlock_005.res" id="72_3gw5o"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/TimberBeam_005.res" id="73_2epuh"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodBeam_022.res" id="74_wnyqm"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodBeam_023.res" id="75_xq56y"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodBeam_024.res" id="76_qkc7i"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/TimberBeam_006.res" id="77_sp8x8"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/TimberBeam_007.res" id="78_iptdh"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/TimberBeam_008.res" id="79_ns0py"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/TimberBeam_009.res" id="80_uoql7"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/TimberBeam_010.res" id="81_e7hxu"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/TimberBeam_011.res" id="82_3d2h4"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/StoneBlock_001.res" id="83_0413d"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/StoneBlock_002.res" id="84_fpb84"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/BrickBlock_006.res" id="85_xp4y1"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodBeam_025.res" id="86_2xp7y"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodPost_003.res" id="87_msj7x"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodPost_004.res" id="88_48fun"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodPost_005.res" id="89_b78ty"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodPost_006.res" id="90_k6b6w"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/BrickBlock_007.res" id="91_sldme"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/BrickBlock_008.res" id="92_a73b1"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/StoneBlock_003.res" id="93_4b7xn"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/StoneBlock_004.res" id="94_afswh"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/StoneBlock_005.res" id="95_n67mg"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodBeam_026.res" id="96_mhkw8"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodPost_007.res" id="97_jeu1b"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodPost_008.res" id="98_0612m"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodPost_009.res" id="99_gyouv"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodPost_010.res" id="100_i8bql"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodBeam_027.res" id="101_bxwt4"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodPost_011.res" id="102_cexm0"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodPost_012.res" id="103_b8dwq"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodPost_013.res" id="104_bfmnu"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodPost_014.res" id="105_stt7d"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/TimberBeam_012.res" id="106_us35a"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodBeam_028.res" id="107_h23g6"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodBeam_029.res" id="108_7c32m"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodBeam_030.res" id="109_dr1av"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodBeam_031.res" id="110_dg8bs"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodBeam_032.res" id="111_qh28y"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/BrickBlock_009.res" id="112_q80xd"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/BrickBlock_010.res" id="113_5fuht"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/RoofPanel_005.res" id="114_nd1qq"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodCrate_003.res" id="115_8u4ib"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodBeam_033.res" id="116_rkh18"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/TimberBeam_013.res" id="117_iinge"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/TimberBeam_014.res" id="118_y8xw6"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodPost_015.res" id="119_ogrmq"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/BrickTower_001.res" id="120_4xplj"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodDrum_001.res" id="121_ri2cf"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodPost_016.res" id="122_xrbr8"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodDrum_002.res" id="123_c6lol"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodPost_017.res" id="124_noxyv"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodDrum_003.res" id="125_v87m2"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodPost_018.res" id="126_842ia"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodDrum_004.res" id="127_030xc"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodPost_019.res" id="128_fvagx"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodStump.res" id="129_0rcsk"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/TreeTrunk_001.res" id="130_uisnv"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/PineTree_001.res" id="131_xstmw"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/TreeTrunk_002.res" id="132_mrt6h"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/TreeTrunk_003.res" id="133_li6jj"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/TreeTrunk_004.res" id="134_4pbrm"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/TreeTrunk_005.res" id="135_40b7j"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/TreeTrunk_006.res" id="136_dighv"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/PineTree_002.res" id="137_8e262"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/TreeTrunk_007.res" id="138_k7r1d"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/PineTree_003.res" id="139_irqrf"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/TreeTrunk_008.res" id="140_opnct"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/PineTree_004.res" id="141_4cp8x"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/TreeTrunk_009.res" id="142_dvh7y"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/PineTree_005.res" id="143_mhjco"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/TreeTrunk_010.res" id="144_1fctp"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/TreeTrunk_011.res" id="145_6aht2"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/PineTree_006.res" id="146_xxkbd"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/TreeTrunk_012.res" id="147_ln2mf"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/PineTree_007.res" id="148_rv7rk"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/TreeTrunk_013.res" id="149_ys2vj"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/TreeTrunk_014.res" id="150_kyw6m"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/TreeTrunk_015.res" id="151_v0ape"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/PineTree_008.res" id="152_ij07w"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/TreeTrunk_016.res" id="153_c3ce7"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/TreeTrunk_017.res" id="154_3qg0l"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/TreeTrunk_018.res" id="155_8d0w0"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/TreeTrunk_019.res" id="156_v4vc4"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/TreeTrunk_020.res" id="157_xrrl0"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/TreeTrunk_021.res" id="158_capqa"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/TreeTrunk_022.res" id="159_wfprn"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/TreeTrunk_023.res" id="160_63ix4"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/TreeTrunk_024.res" id="161_d1o5f"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/TreeTrunk_025.res" id="162_fc8cr"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/PineTree_009.res" id="163_b15hx"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/TreeTrunk_026.res" id="164_ishqk"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/TreeTrunk_027.res" id="165_g4grt"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/TreeTrunk_028.res" id="166_pxwtc"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/TreeTrunk_029.res" id="167_mx5a3"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/TreeTrunk_030.res" id="168_j33bw"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/PineTree_010.res" id="169_fah4w"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/TreeTrunk_031.res" id="170_unnjv"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/TreeTrunk_032.res" id="171_23usd"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/TreeTrunk_033.res" id="172_6rcp0"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/TreeTrunk_034.res" id="173_p4qap"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/TreeTrunk_035.res" id="174_sgpi4"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/TreeTrunk_036.res" id="175_1c4tq"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/TreeTrunk_037.res" id="176_61dcy"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/TreeTrunk_038.res" id="177_8x4h7"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/TreeTrunk_039.res" id="178_1smvf"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/PineTree_011.res" id="179_sv0pj"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/TreeTrunk_040.res" id="180_4stc6"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/TreeTrunk_041.res" id="181_fdt5p"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/TreeTrunk_042.res" id="182_p8gt7"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/TreeTrunk_043.res" id="183_oknes"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodPin.res" id="184_5t1io"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/TreeTrunk_044.res" id="185_wulw0"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/PineTree_012.res" id="186_ol0bo"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/TreeTrunk_045.res" id="187_sudpl"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/PineTree_013.res" id="188_xhu2n"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/TreeTrunk_046.res" id="189_cxjvt"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/TreeTrunk_047.res" id="190_vaecx"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/PineTree_014.res" id="191_rbwqw"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/BrickTower_002.res" id="192_dam2w"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodDrum_005.res" id="193_c2lch"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodPost_020.res" id="194_q8gdw"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodPost_021.res" id="195_ddsd5"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/TreeTrunk_048.res" id="196_jsop1"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/TreeTrunk_049.res" id="197_a2p6j"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/PineTree_015.res" id="198_r5pe8"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/TreeTrunk_050.res" id="199_04yf0"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/TreeTrunk_051.res" id="200_h0ei7"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/HexIslandBase.res" id="201_k2khh"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/HexIslandSurfaceCopy.res" id="203_ent15"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/HexIslandRockSpire.res" id="204_4kdyy"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/HexTileGuide_02.res" id="207_ap756"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/SnowPatch_001.res" id="209_owndy"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/RoofBoard_001.res" id="210_mrc3v"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodBeam_034.res" id="211_bbaq0"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/RedPanel_001.res" id="212_ni6ac"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodSlat_001.res" id="213_pic2j"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodSlat_002.res" id="214_v1v1a"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodSlat_003.res" id="215_a0lmu"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodSlat_004.res" id="216_yrwob"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodSlat_005.res" id="217_8redi"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/RedPanel_002.res" id="218_4btcu"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/SnowPatch_002.res" id="219_5sq4s"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodTwig_001.res" id="220_j0001"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodTwig_002.res" id="221_faxjg"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodTwig_003.res" id="222_6hax7"]
+[ext_resource type="Material" uid="uid://qepqpn6pm117" path="res://assets/visual/materials/HexNavy.tres" id="222_wufuq"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/GrassPatch_011.res" id="223_hprkq"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodTwig_004.res" id="224_ofxjs"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodBoard_001.res" id="225_dean0"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodSlat_006.res" id="226_xipph"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodBoard_002.res" id="227_p16iy"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/SnowPatch_003.res" id="228_s8pmq"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodBoard_003.res" id="229_ij7g5"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodBeam_035.res" id="230_s4iq5"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/RedPanel_003.res" id="231_05ilx"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodPlank_001.res" id="232_i2quq"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodPlank_002.res" id="233_kn378"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodPlank_003.res" id="234_j7lw0"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodPlank_004.res" id="235_erjaa"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodPlank_005.res" id="236_m6lcc"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/SnowPatch_004.res" id="237_8oxqv"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodPlank_006.res" id="238_u0bqy"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/SnowPatch_005.res" id="239_xbmww"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodBeam_036.res" id="240_12tct"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WoodBeam_037.res" id="241_423gp"]
+[ext_resource type="Script" uid="uid://7wcdejcqa8b" path="res://scenes/Windmill.gd" id="242_sxp34"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/Windmill.res" id="242_xhu6c"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/RedBerry_001.res" id="243_yyaxk"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/RedBerry_002.res" id="244_p28um"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/RedBerry_003.res" id="245_bntq3"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/RedBerry_004.res" id="246_grky2"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/RedBerry_005.res" id="247_qv2bf"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/RedBerry_006.res" id="248_v2w75"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/RedBerry_007.res" id="249_a74hq"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/RedBerry_008.res" id="250_rb4ui"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/RedBerry_009.res" id="251_hukaf"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/RedBerry_010.res" id="252_phf64"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/RedBush_001.res" id="253_lw5gd"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/RedBerry_011.res" id="254_0fmsp"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/RedBerry_012.res" id="255_vdueb"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/RedBerry_013.res" id="256_1xjs0"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/RedBerry_014.res" id="257_xagw0"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/RedBerry_015.res" id="258_tag1e"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/RedBerry_016.res" id="259_o6j06"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/RedBerry_017.res" id="260_sxbyd"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/RedBerry_018.res" id="261_tise5"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/RedBerry_019.res" id="262_lyfwo"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/RedBerry_020.res" id="263_olvvd"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/RedBerry_021.res" id="264_bed7q"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/RedBerry_022.res" id="265_41xra"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/RedBerry_023.res" id="266_4hcm0"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/RedBerry_024.res" id="267_b5gqe"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/RedBerry_025.res" id="268_1o8si"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/RedBerry_026.res" id="269_4ihsk"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/RedBerry_027.res" id="270_nbr1b"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/RedBerry_028.res" id="271_rrnbo"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/RedBerry_029.res" id="272_fr50q"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/RedBerry_030.res" id="273_todk2"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/RedBerry_031.res" id="274_lk3k0"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/RedBerry_032.res" id="275_gks7x"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WhiteStone_001.res" id="276_6cuu2"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WhiteStone_002.res" id="277_fqtlr"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WhiteStone_003.res" id="278_78a75"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WhiteStone_004.res" id="279_yg8qe"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WhiteStone_005.res" id="280_wo5ld"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WhiteStone_006.res" id="281_pjxeu"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_001.res" id="282_8m07d"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/GreyStone_001.res" id="283_3a78c"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_002.res" id="284_7vw4q"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_003.res" id="285_fgsgg"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_004.res" id="286_n8ke7"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_005.res" id="287_wo3iq"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_006.res" id="288_vy4jt"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_007.res" id="289_h8nhq"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_008.res" id="290_3gjeg"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_009.res" id="291_2exsk"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_010.res" id="292_o7gq0"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_011.res" id="293_lhco4"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_012.res" id="294_cy4cc"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_013.res" id="295_aq63s"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_014.res" id="296_mhv6v"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_015.res" id="297_kc1jo"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/BroadleafTree_001.res" id="298_4rrr7"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/BroadleafTree_002.res" id="299_fgg8a"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/BroadleafTree_003.res" id="300_4mhrh"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_016.res" id="301_yyn2y"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_017.res" id="302_5w1lh"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_018.res" id="303_fjtfm"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/BroadleafTree_004.res" id="304_gatja"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_019.res" id="305_8x5fn"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_020.res" id="306_e0urg"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_021.res" id="307_xfu26"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_022.res" id="308_bix65"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_023.res" id="309_n40ds"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_024.res" id="310_7ml47"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_025.res" id="311_lhdpd"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_026.res" id="312_jddtq"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_027.res" id="313_jjddc"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_028.res" id="314_0qbuf"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_029.res" id="315_p0dk2"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/BroadleafTree_005.res" id="316_d44nv"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/BroadleafTree_006.res" id="317_8444a"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_030.res" id="318_llrv0"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_031.res" id="319_cy6jk"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_032.res" id="320_mdhbv"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_033.res" id="321_gnhho"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_034.res" id="322_d871b"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_035.res" id="323_8htt5"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_036.res" id="324_iss5n"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/BroadleafTree_007.res" id="325_ubak4"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_037.res" id="326_7a0ro"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_038.res" id="327_ov4x7"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_039.res" id="328_phnox"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_040.res" id="329_fhjqj"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_041.res" id="330_c4kte"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_042.res" id="331_h0slq"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_043.res" id="332_hqqfy"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_044.res" id="333_qbxrp"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_045.res" id="334_ob30s"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_046.res" id="335_lgors"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_047.res" id="336_327g2"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_048.res" id="337_4imuf"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/BroadleafTree_008.res" id="338_27om0"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_049.res" id="339_u4i1n"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_050.res" id="340_4iuyk"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_051.res" id="341_83ysk"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_052.res" id="342_fly8v"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_053.res" id="343_e5j83"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_054.res" id="344_nn3ek"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_055.res" id="345_nk8kj"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/BrownMound_001.res" id="346_a03hl"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/BrownMound_002.res" id="347_g8ii6"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_056.res" id="348_wopxr"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_057.res" id="349_6xe7l"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_058.res" id="350_2c6qb"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_059.res" id="351_hbjvd"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/BroadleafTree_009.res" id="352_aqcby"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_060.res" id="353_sc041"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_061.res" id="354_3atrf"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_062.res" id="355_1uufa"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_063.res" id="356_yqmlh"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_064.res" id="357_a0y5a"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_065.res" id="358_ho1n6"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_066.res" id="359_emuvb"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_067.res" id="360_kd8l7"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_068.res" id="361_wdphl"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_069.res" id="362_60guq"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/BroadleafTree_010.res" id="363_3q6qa"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/BroadleafTree_011.res" id="364_vpmhw"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/BroadleafTree_012.res" id="365_ndki7"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/BroadleafTree_013.res" id="366_gp6g6"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/BroadleafTree_014.res" id="367_w0i2f"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_070.res" id="368_lemll"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_071.res" id="369_j5tlo"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/BroadleafTree_015.res" id="370_nke0b"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_072.res" id="371_gu5u6"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_073.res" id="372_wjdvb"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_074.res" id="373_f0u1d"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_075.res" id="374_7dei7"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_076.res" id="375_uxgba"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_077.res" id="376_0hrh6"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_078.res" id="377_7gkvu"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_079.res" id="378_f7fls"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_080.res" id="379_swm5m"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_081.res" id="380_sbuyb"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_082.res" id="381_6juf3"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/RedBush_002.res" id="382_thw0v"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/RedBush_003.res" id="383_rhrmo"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_083.res" id="384_g0o32"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/BroadleafTree_016.res" id="385_6b35e"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_084.res" id="386_rebyi"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_085.res" id="387_dnwhu"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_086.res" id="388_0o2e4"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_087.res" id="389_0oj2v"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_088.res" id="390_megl4"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_089.res" id="391_sh2fx"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_090.res" id="392_jc1oi"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/BroadleafTree_017.res" id="393_ohlh7"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WhiteStone_007.res" id="394_p7wpr"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WhiteStone_008.res" id="395_dl5li"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WhiteStone_009.res" id="396_gmx7t"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WhiteStone_010.res" id="397_easm4"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WhiteStone_011.res" id="398_8jywr"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WhiteStone_012.res" id="399_chaxl"]
+[ext_resource type="Material" uid="uid://7dt7aqylc1xt" path="res://assets/visual/materials/RockDark.tres" id="399_li0q1"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_091.res" id="400_mxphp"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_092.res" id="401_81okq"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_093.res" id="402_bybej"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_094.res" id="403_bjxf4"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_095.res" id="404_t6ie3"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_096.res" id="405_4gygq"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WhiteStone_013.res" id="406_tfitl"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WhiteStone_014.res" id="407_6hn21"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WhiteStone_015.res" id="408_uoyeu"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/WhiteStone_016.res" id="409_xdhfd"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/BroadleafTree_018.res" id="410_akslk"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/BroadleafTree_019.res" id="411_brrec"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/BroadleafTree_020.res" id="412_g6nd6"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/BroadleafTree_021.res" id="413_n8jmt"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/BrownMound_003.res" id="414_5vnab"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_097.res" id="415_ft7lp"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_098.res" id="416_x2dgo"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_099.res" id="417_rmy1k"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_100.res" id="418_ec4vk"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/BroadleafTree_022.res" id="419_4cg7p"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/BroadleafTree_023.res" id="420_4jctb"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/BroadleafTree_024.res" id="421_twedr"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/BroadleafTree_025.res" id="422_gn3gh"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/BroadleafTree_026.res" id="423_75w6w"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/BroadleafTree_027.res" id="424_2jgjm"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/BroadleafTree_028.res" id="425_0p0fp"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_101.res" id="426_m56y0"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_102.res" id="427_b465a"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_103.res" id="428_t8fic"]
+[ext_resource type="ArrayMesh" path="res://assets/visual/meshes/hex_island_scenery/LeafCluster_104.res" id="429_6sq7c"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bq5g2"]
+albedo_color = Color(0.10477247, 0.3803124, 0, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_abopq"]
+transparency = 1
+albedo_color = Color(0.08235294, 0.11764706, 1, 0.28235295)
+
+[node name="HexIslandScenery" type="Node3D" unique_id=1211293355]
+
+[node name="GrassPatch_001" type="MeshInstance3D" parent="." unique_id=1526851741]
+transform = Transform3D(0.2651286, 0, -0.9642131, 0, 1, 0, 0.9642131, 0, 0.2651286, -99.078156, -0.9637425, -48.363255)
+mesh = ExtResource("1_182g4")
+
+[node name="GrassPatch_002" type="MeshInstance3D" parent="." unique_id=1475064933]
+transform = Transform3D(0.99962914, 0, 0.027232023, 0, 1, 0, -0.027232023, 0, 0.99962914, -98.17602, -1.0559754, -44.164913)
+mesh = ExtResource("2_3j3pm")
+
+[node name="GrassPatch_003" type="MeshInstance3D" parent="." unique_id=1327556416]
+transform = Transform3D(1.4272002, 0, 0.03887997, 0, 1.4277297, 0, -0.03887997, 0, 1.4272002, -101.992, -2.4927173, -43.292904)
+mesh = ExtResource("3_pl2wq")
+
+[node name="GrassPatch_004" type="MeshInstance3D" parent="." unique_id=1985919582]
+transform = Transform3D(0.2651286, 0, -0.9642131, 0, 1, 0, 0.9642131, 0, 0.2651286, -1.0056381, -0.9637425, -71.81456)
+mesh = ExtResource("4_bwtvl")
+
+[node name="GrassPatch_005" type="MeshInstance3D" parent="." unique_id=462852955]
+transform = Transform3D(0.99962914, 0, 0.027232023, 0, 1, 0, -0.027232023, 0, 0.99962914, -0.103500366, -1.0559754, -67.61622)
+mesh = ExtResource("5_x2hq6")
+
+[node name="GrassPatch_006" type="MeshInstance3D" parent="." unique_id=431068452]
+transform = Transform3D(1.4272002, 0, 0.03887997, 0, 1.4277297, 0, -0.03887997, 0, 1.4272002, -3.9194794, -2.4927173, -66.74421)
+mesh = ExtResource("6_adle7")
+
+[node name="GrassPatch_007" type="MeshInstance3D" parent="." unique_id=621787259]
+transform = Transform3D(-0.5715709, 0, 0.8205528, 0, 1, 0, -0.8205528, 0, -0.5715709, 30.199057, -3.0127223, -67.77392)
+mesh = ExtResource("7_ym0rb")
+
+[node name="GrassPatch_008" type="MeshInstance3D" parent="." unique_id=879777620]
+transform = Transform3D(-0.9332942, 0, -0.35911307, 0, 1, 0, 0.35911307, 0, -0.9332942, 27.948174, -3.1049578, -71.430885)
+mesh = ExtResource("8_vfkb2")
+
+[node name="GrassPatch_009" type="MeshInstance3D" parent="." unique_id=1111160176]
+transform = Transform3D(-1.3324916, 0, -0.51271635, 0, 1.4277297, 0, 0.5127163, 0, -1.3324916, 33.385525, -2.8565402, -75.26446)
+mesh = ExtResource("9_ev40b")
+
+[node name="WatchTowerBase_001" type="MeshInstance3D" parent="." unique_id=703116433]
+transform = Transform3D(1.4451375, 0, 0, 0, 1.4451375, 0, 0, 0, 1.4451375, 83.82569, 3.4530132, -132.39973)
+mesh = ExtResource("10_3pr3d")
+
+[node name="WatchTowerBase_002" type="MeshInstance3D" parent="." unique_id=597376387]
+transform = Transform3D(1.4451375, 0, 0, 0, 1.4451375, 0, 0, 0, 1.4451375, 106.97114, 3.4530132, -132.39973)
+mesh = ExtResource("11_qoks0")
+
+[node name="WatchTowerCap_001" type="MeshInstance3D" parent="." unique_id=231855535]
+transform = Transform3D(1.4451375, 0, 0, 0, 1.4451375, 0, 0, 0, 1.4451375, 83.82569, 3.4530132, -132.39973)
+mesh = ExtResource("12_gnc1m")
+surface_material_override/0 = ExtResource("13_5h4fh")
+
+[node name="WatchTowerCap_002" type="MeshInstance3D" parent="." unique_id=1448921597]
+transform = Transform3D(1.4451375, 0, 0, 0, 1.4451375, 0, 0, 0, 1.4451375, 106.97114, 3.4530132, -132.39973)
+mesh = ExtResource("13_pt5v0")
+surface_material_override/0 = ExtResource("13_5h4fh")
+
+[node name="WatchTowerBase_003" type="MeshInstance3D" parent="." unique_id=1036223321]
+transform = Transform3D(1.4451375, 0, 0, 0, 1.4451375, 0, 0, 0, 1.4451375, 147.22351, 3.4530132, -132.39973)
+mesh = ExtResource("14_34frn")
+
+[node name="WatchTowerCap_003" type="MeshInstance3D" parent="." unique_id=1327460752]
+transform = Transform3D(1.4451375, 0, 0, 0, 1.4451375, 0, 0, 0, 1.4451375, 147.22351, 3.4530132, -132.39973)
+mesh = ExtResource("15_1efh2")
+surface_material_override/0 = ExtResource("13_5h4fh")
+
+[node name="WatchTowerBase_004" type="MeshInstance3D" parent="." unique_id=1311908801]
+transform = Transform3D(1.4451375, 0, 0, 0, 1.4451375, 0, 0, 0, 1.4451375, 49.557583, 3.4530132, -132.39973)
+mesh = ExtResource("16_haqfu")
+
+[node name="WatchTowerCap_004" type="MeshInstance3D" parent="." unique_id=1443794552]
+transform = Transform3D(1.4451375, 0, 0, 0, 1.4451375, 0, 0, 0, 1.4451375, 49.557583, 3.4530132, -132.39973)
+mesh = ExtResource("17_rfdco")
+surface_material_override/0 = ExtResource("13_5h4fh")
+
+[node name="GrassPatch_010" type="MeshInstance3D" parent="." unique_id=1116101542]
+transform = Transform3D(0.2651286, 0, -0.9642131, 0, 1, 0, 0.9642131, 0, 0.2651286, 8.920958, -0.9637425, -85.24907)
+mesh = ExtResource("18_cfogy")
+
+[node name="WatchTowerBase_005" type="MeshInstance3D" parent="." unique_id=1144153650]
+transform = Transform3D(0.02292689, 0, 1.4449558, 0, 1.4451375, 0, -1.4449558, 0, 0.02292689, 49.86801, 3.4530132, -171.30644)
+mesh = ExtResource("19_pqj6w")
+
+[node name="WatchTowerCap_005" type="MeshInstance3D" parent="." unique_id=507067068]
+transform = Transform3D(0.02292689, 0, 1.4449558, 0, 1.4451375, 0, -1.4449558, 0, 0.02292689, 49.86801, 3.4530132, -171.30644)
+mesh = ExtResource("20_gicwx")
+surface_material_override/0 = ExtResource("22_wufuq")
+
+[node name="WatchTowerBase_006" type="MeshInstance3D" parent="." unique_id=304178168]
+transform = Transform3D(1.4440019, 0, -0.0572774, 0, 1.4451375, 0, 0.0572774, 0, 1.4440019, 11.953377, 3.4530132, -173.23575)
+mesh = ExtResource("21_e3i5t")
+
+[node name="WatchTowerCap_006" type="MeshInstance3D" parent="." unique_id=924118840]
+transform = Transform3D(1.4440019, 0, -0.0572774, 0, 1.4451375, 0, 0.0572774, 0, 1.4440019, 11.953377, 3.4530132, -173.23575)
+mesh = ExtResource("22_8vmsy")
+surface_material_override/0 = ExtResource("22_wufuq")
+
+[node name="PineSapling_001" type="MeshInstance3D" parent="." unique_id=970733362]
+transform = Transform3D(0.72900224, 0, 0, 0, 0.25688776, 0, 0, 0, 0.72900224, -67.937294, 3.1380076, 121.20616)
+mesh = ExtResource("23_vvm3m")
+
+[node name="PineSapling_002" type="MeshInstance3D" parent="." unique_id=1173777059]
+transform = Transform3D(0.82062757, -0.0452258, 0.19210948, 0.12655409, 0.29698315, 0.022444215, -0.19329251, 0.0024361694, 0.8302998, -68.000565, 2.4522882, 121.20616)
+mesh = ExtResource("24_ugudd")
+
+[node name="PineSapling_003" type="MeshInstance3D" parent="." unique_id=920674343]
+transform = Transform3D(0.72900224, 0, 0, 0, 0.25688776, 0, 0, 0, 0.72900224, 11.2314, 2.7106466, -30.8254)
+mesh = ExtResource("25_uy8cd")
+
+[node name="PineSapling_004" type="MeshInstance3D" parent="." unique_id=566555538]
+transform = Transform3D(0.82062757, -0.0452258, 0.19210948, 0.12655409, 0.29698315, 0.022444215, -0.19329251, 0.0024361694, 0.8302998, 11.168129, 2.0249271, -30.8254)
+mesh = ExtResource("26_8tmhx")
+
+[node name="PineSapling_005" type="MeshInstance3D" parent="." unique_id=1804169837]
+transform = Transform3D(0.72900224, 0, 0, 0, 0.25688776, 0, 0, 0, 0.72900224, -75.08285, 2.7608175, 99.462746)
+mesh = ExtResource("27_clslu")
+
+[node name="PineSapling_006" type="MeshInstance3D" parent="." unique_id=1287884949]
+transform = Transform3D(0.82062757, -0.0452258, 0.19210948, 0.12655409, 0.29698315, 0.022444215, -0.19329251, 0.0024361694, 0.8302998, -75.14612, 2.075098, 99.462746)
+mesh = ExtResource("28_tidhr")
+
+[node name="PineSapling_007" type="MeshInstance3D" parent="." unique_id=1235541326]
+transform = Transform3D(0.72900224, 0, 0, 0, 0.25688776, 0, 0, 0, 0.72900224, -41.71933, 2.7608175, 91.02377)
+mesh = ExtResource("29_ky7e0")
+
+[node name="PineSapling_008" type="MeshInstance3D" parent="." unique_id=553034372]
+transform = Transform3D(0.82062757, -0.0452258, 0.19210948, 0.12655409, 0.29698315, 0.022444215, -0.19329251, 0.0024361694, 0.8302998, -41.7826, 2.075098, 91.02377)
+mesh = ExtResource("30_htuyl")
+
+[node name="PineSapling_009" type="MeshInstance3D" parent="." unique_id=2100187496]
+transform = Transform3D(1.3891151, 0, 0, 0, 0.4895001, 0, 0, 0, 1.3891151, -63.650246, 3.3745534, 52.62942)
+mesh = ExtResource("31_ns2vq")
+
+[node name="PineSapling_010" type="MeshInstance3D" parent="." unique_id=1148645555]
+transform = Transform3D(1.5637074, -0.08617783, 0.36606503, 0.24114905, 0.5659018, 0.042767502, -0.36831927, 0.004642125, 1.5821378, -63.77081, 2.0679138, 52.62942)
+mesh = ExtResource("32_akjy7")
+
+[node name="PineSapling_011" type="MeshInstance3D" parent="." unique_id=1644444111]
+transform = Transform3D(0.72900224, 0, 0, 0, 0.25688776, 0, 0, 0, 0.72900224, -67.36076, -2.2658935, -50.14099)
+mesh = ExtResource("33_n30wv")
+
+[node name="RedRoofCone" type="MeshInstance3D" parent="." unique_id=746918723]
+transform = Transform3D(3.994213, 0, 0, 0, 2.652554, 0, 0, 0, 3.994213, -126.67677, 30.319933, -135.41475)
+mesh = ExtResource("34_7vk0y")
+
+[node name="BrickBlock_001" type="MeshInstance3D" parent="." unique_id=1075090850]
+transform = Transform3D(0.967907, 0, 0.2513087, 0, 1.1912248, 0, -0.2513087, 0, 0.967907, 55.794525, -2.38912, -89.87302)
+mesh = ExtResource("35_wc5dk")
+
+[node name="BrickBlock_002" type="MeshInstance3D" parent="." unique_id=1420515789]
+transform = Transform3D(0.43417612, -0.0016594353, -0.28731564, 0.007393457, 1.2912265, 0.00996084, 0.28722122, -0.030729415, 0.43406233, 74.4879, 0.9758084, -67.67443)
+mesh = ExtResource("36_fmt1b")
+
+[node name="WoodCrate_001" type="MeshInstance3D" parent="." unique_id=871928346]
+transform = Transform3D(5.410834, 0, 0, 0, 1, 0, 0, 0, 3.6306808, 64.35575, 3.8146973e-06, -93.777916)
+mesh = ExtResource("37_2u0uu")
+
+[node name="RoofPanel_001" type="MeshInstance3D" parent="." unique_id=77999779]
+transform = Transform3D(4.3751574, 0, 0, 0, 1.6080061, -0.17548043, 0, 2.204963, 0.12797204, 65.4061, 5.5484443, -95.65542)
+mesh = ExtResource("38_ufn25")
+
+[node name="RoofPanel_002" type="MeshInstance3D" parent="." unique_id=866766657]
+transform = Transform3D(2.633841, 0, 0, 0, 0.9337568, -0.109529346, 0, 1.1738037, 0.08713022, 58.955944, 3.1661472, -94.03504)
+mesh = ExtResource("39_qwucc")
+
+[node name="BrickBlock_003" type="MeshInstance3D" parent="." unique_id=1918390984]
+transform = Transform3D(5.410834, 0, 0, 0, 1, 0, 0, 0, 3.6306808, 64.35575, 3.8146973e-06, -93.777916)
+mesh = ExtResource("40_rybj4")
+
+[node name="WoodBeam_001" type="MeshInstance3D" parent="." unique_id=434608322]
+transform = Transform3D(0.14522062, 0, 0, 0, 1, 0, 0, 0, 0.14522062, 61.516384, 0.17418864, -90.223076)
+mesh = ExtResource("41_v3epc")
+
+[node name="WoodBeam_002" type="MeshInstance3D" parent="." unique_id=1282601867]
+transform = Transform3D(3.2769074, 0, 0, 0, 0, -0.3248421, 0, 0.27565295, 0, 65.47913, 0.0040530562, -87.9328)
+mesh = ExtResource("42_kulqo")
+
+[node name="RoofPanel_003" type="MeshInstance3D" parent="." unique_id=896411401]
+transform = Transform3D(6.0622835, -0.64641505, -0.037518494, -9.4487476e-08, 1.6078453, -0.17547116, 1.8591205, 2.1078525, 0.12234157, 98.53729, 5.5477157, -95.44568)
+mesh = ExtResource("43_5njud")
+
+[node name="WoodCrate_002" type="MeshInstance3D" parent="." unique_id=1475278202]
+transform = Transform3D(5.1280828, 0, -1.1583092, 0, 1, 0, 1.7262381, 0, 3.4409537, 98.03937, 3.33786e-06, -93.70761)
+mesh = ExtResource("44_x0be3")
+
+[node name="WoodBeam_003" type="MeshInstance3D" parent="." unique_id=1253225991]
+transform = Transform3D(0.13763191, 0, -0.046330266, 0, 1, 0, 0.046330266, 0, 0.13763191, 94.214264, 0.17418814, -91.244385)
+mesh = ExtResource("45_v3hfo")
+
+[node name="WoodBeam_004" type="MeshInstance3D" parent="." unique_id=324654471]
+transform = Transform3D(-0.40960208, 0, 0, 0, -0.12214525, 0, 0, 0, -0.12214525, 103.771965, 19.819487, 21.097677)
+mesh = ExtResource("46_mja5l")
+
+[node name="WoodBeam_005" type="MeshInstance3D" parent="." unique_id=1176969385]
+transform = Transform3D(-0.40960208, 0, 0, 0, -0.12214525, 0, 0, 0, -0.12214525, 103.771965, 19.819487, 21.752565)
+mesh = ExtResource("47_22qbf")
+
+[node name="WoodBeam_006" type="MeshInstance3D" parent="." unique_id=2126139117]
+transform = Transform3D(0.10952771, -0.046341307, 0.108190395, 0.27496898, -0.07158804, -0.055417523, -0.28314236, -0.0874477, -0.011966613, 103.771965, 20.013863, 21.752565)
+mesh = ExtResource("48_yg2tp")
+
+[node name="RedBarn" type="MeshInstance3D" parent="." unique_id=1785808951]
+transform = Transform3D(0.16809739, 0, 0.047073867, 0, 0.75399494, 0, -0.08629852, 0, 0.09169328, 75.47471, 2.4513526, -104.644356)
+mesh = ExtResource("49_ahuby")
+
+[node name="WoodBeam_007" type="MeshInstance3D" parent="." unique_id=1927610828]
+transform = Transform3D(0.27135184, -0.07664732, 0.049968652, -0.2531579, -0.09361862, -0.021350492, -0.17335837, 0.016739326, 0.10939266, 104.1224, 20.016783, 21.281107)
+mesh = ExtResource("50_ylh12")
+
+[node name="WoodBeam_008" type="MeshInstance3D" parent="." unique_id=1202298046]
+transform = Transform3D(-0.3077126, 0.06233629, 0.051122464, -0.2531579, -0.09361861, -0.021350505, -0.094857134, 0.047636174, -0.10885822, 103.55633, 20.016783, 21.291265)
+mesh = ExtResource("51_khx2t")
+
+[node name="WoodBeam_009" type="MeshInstance3D" parent="." unique_id=1203530118]
+transform = Transform3D(-0.07682715, 0.08536239, 0, -1.0346258, -0.0063386676, 0, 0, 0, -0.08427073, 103.948814, 20.228762, 20.354256)
+mesh = ExtResource("52_rhx7w")
+
+[node name="WoodBeam_010" type="MeshInstance3D" parent="." unique_id=2132966318]
+transform = Transform3D(-0.07682715, 0.08536239, 0, -1.0346258, -0.0063386676, 0, 0, 0, -0.08427073, 103.818794, 20.23189, 22.458937)
+mesh = ExtResource("53_55ipl")
+
+[node name="WoodBeam_011" type="MeshInstance3D" parent="." unique_id=919302806]
+transform = Transform3D(-0.1967616, 0.2186211, 0, -2.6497746, -0.016233923, 0, 0, 0, -0.21582529, 71.56203, 8.916472, -26.089592)
+mesh = ExtResource("54_6k5fi")
+
+[node name="WoodBeam_012" type="MeshInstance3D" parent="." unique_id=1675452107]
+transform = Transform3D(-0.1710759, 0.1869891, 0.11179432, 2.649769, 0.016233847, 0.0004353576, 0.09734744, -0.11327075, 0.1846142, 71.5646, 10.585939, -26.089193)
+mesh = ExtResource("55_rp8j0")
+
+[node name="TimberBeam_001" type="MeshInstance3D" parent="." unique_id=624695666]
+transform = Transform3D(-0.13598606, 0, 0.36710146, 0, 2.3735144, 0, -0.36710146, 0, -0.13598606, 6.921765, 9.225472, 77.166245)
+mesh = ExtResource("56_6xwf6")
+
+[node name="WoodBeam_013" type="MeshInstance3D" parent="." unique_id=1069519034]
+transform = Transform3D(-0.015397735, 0.2585209, 0, -3.1333756, -0.0012703986, 0, 0, 0, -0.25451717, 69.18085, 0.8337445, -47.11061)
+mesh = ExtResource("57_bk3uo")
+
+[node name="WoodBeam_014" type="MeshInstance3D" parent="." unique_id=333593329]
+transform = Transform3D(-0.015397735, 0.2585209, 0, -3.1333756, -0.0012703986, 0, 0, 0, -0.25451717, 64.550606, 1.8947735, -40.584087)
+mesh = ExtResource("58_ynhp0")
+
+[node name="WoodBeam_015" type="MeshInstance3D" parent="." unique_id=1630279414]
+transform = Transform3D(-0.015397923, 0.25852084, -1.23000286e-08, -3.1309235, -0.0012694191, 0.010067817, -0.12394548, -5.0265655e-05, -0.25431797, 61.24781, 1.4341371, -34.11644)
+mesh = ExtResource("59_nwxce")
+
+[node name="WoodBeam_016" type="MeshInstance3D" parent="." unique_id=1056362987]
+transform = Transform3D(-0.015397735, 0.2585209, 0, -3.1333756, -0.0012703986, 0, 0, 0, -0.25451717, 57.946877, 1.9501767, -28.528988)
+mesh = ExtResource("60_7fd2h")
+
+[node name="WoodBeam_017" type="MeshInstance3D" parent="." unique_id=1766462903]
+transform = Transform3D(1.7284288, 0.21563368, -0.0007648783, 0.12031297, -0.005634139, 0.25426897, -2.6108117, 0.14249575, 0.011211002, 67.37867, 3.1946268, -44.347298)
+mesh = ExtResource("61_567dv")
+
+[node name="BrickBlock_004" type="MeshInstance3D" parent="." unique_id=146747540]
+transform = Transform3D(-0.6965487, 0, 3.1059299, 0, 1.0680324, 0, -2.3245382, 0, -0.93069303, -55.710815, 1.4436843, -38.817673)
+mesh = ExtResource("62_rbo03")
+
+[node name="WoodPost_002" type="MeshInstance3D" parent="." unique_id=1478839302]
+transform = Transform3D(-0.6965487, 0, 3.1059299, 0, 1.499538, 0, -2.3245382, 0, -0.93069303, -55.710815, 3.898315, -38.817673)
+mesh = ExtResource("63_o7dpj")
+
+[node name="TimberBeam_002" type="MeshInstance3D" parent="." unique_id=5604600]
+transform = Transform3D(-0.735753, 0, 3.2807434, 0, 0.096782915, 0, -2.4553716, 0, -0.9830759, -55.710815, 2.5591831, -38.817673)
+mesh = ExtResource("64_drsll")
+
+[node name="WoodBeam_018" type="MeshInstance3D" parent="." unique_id=1688721295]
+transform = Transform3D(-0.8933947, 0, 3.2807434, 0, 0.096782915, 0, -2.981457, 0, -0.9830759, -55.475506, 0.46556026, -38.02413)
+mesh = ExtResource("65_tdkdh")
+
+[node name="TimberBeam_003" type="MeshInstance3D" parent="." unique_id=2007287375]
+transform = Transform3D(-0.735753, 0, 3.2807434, 0, 0.096782915, 0, -2.4553716, 0, -0.9830759, -55.710815, 5.3592005, -38.817673)
+mesh = ExtResource("66_7o8fn")
+
+[node name="RoofPanel_004" type="MeshInstance3D" parent="." unique_id=712795123]
+transform = Transform3D(-0.735753, 0, 3.2807434, 0, 0.096782915, 0, -2.4553716, 0, -0.9830759, -55.710815, 5.5335073, -38.817673)
+mesh = ExtResource("67_q050k")
+
+[node name="WoodBeam_019" type="MeshInstance3D" parent="." unique_id=1578411394]
+transform = Transform3D(2.7165537, 0, 0.7713765, 0, 0.096782915, 0, -0.6315319, 0, 3.3180997, -55.592136, 0.42877546, -37.88)
+mesh = ExtResource("68_6nfdo")
+
+[node name="WoodBeam_020" type="MeshInstance3D" parent="." unique_id=266654596]
+transform = Transform3D(-0.634984, 0, 0.21440335, 0, 0.08352751, 0, -2.1190832, 0, -0.064246036, -52.8686, 5.5335073, -39.669342)
+mesh = ExtResource("69_d3vfs")
+
+[node name="WoodBeam_021" type="MeshInstance3D" parent="." unique_id=371163663]
+transform = Transform3D(-0.634984, 0, 0.21440335, 0, 0.08352751, 0, -2.1190832, 0, -0.064246036, -58.741722, 5.5475783, -37.90792)
+mesh = ExtResource("70_68o8a")
+
+[node name="TimberBeam_004" type="MeshInstance3D" parent="." unique_id=1000747559]
+transform = Transform3D(-0.6965487, 0, 3.1059299, 0, 1.499538, 0, -2.3245382, 0, -0.93069303, -55.710815, 3.898315, -38.817673)
+mesh = ExtResource("71_3x4og")
+
+[node name="BrickBlock_005" type="MeshInstance3D" parent="." unique_id=1089359606]
+transform = Transform3D(0.9582019, 0, 0.28609288, 0, 0.16856956, 0, -0.28609288, 0, 0.9582019, -51.633415, 0.3842144, -39.864506)
+mesh = ExtResource("72_3gw5o")
+
+[node name="TimberBeam_005" type="MeshInstance3D" parent="." unique_id=1962441328]
+transform = Transform3D(0.7918334, 0.008287038, 0.23641981, -0.0389744, 0.16836575, -0.011636688, -0.236706, -2.1621441e-10, 0.792792, -51.633415, 0.5548959, -39.864506)
+mesh = ExtResource("73_2epuh")
+
+[node name="WoodBeam_022" type="MeshInstance3D" parent="." unique_id=952759846]
+transform = Transform3D(-0.015397735, 0.2585209, 0, -3.1333756, -0.0012703986, 0, 0, 0, -0.25451717, -52.165283, 2.39723, -37.606693)
+mesh = ExtResource("74_wnyqm")
+
+[node name="WoodBeam_023" type="MeshInstance3D" parent="." unique_id=470542530]
+transform = Transform3D(-0.015397735, 0.2585209, 0, -3.1333756, -0.0012703986, 0, 0, 0, -0.25451717, -53.234146, 2.39723, -41.90931)
+mesh = ExtResource("75_xq56y")
+
+[node name="WoodBeam_024" type="MeshInstance3D" parent="." unique_id=890095915]
+transform = Transform3D(-0.015397735, 0.2585209, 0, -3.1333756, -0.0012703986, 0, 0, 0, -0.25451717, -58.246628, 2.39723, -35.710194)
+mesh = ExtResource("76_qkc7i")
+
+[node name="TimberBeam_006" type="MeshInstance3D" parent="." unique_id=380117201]
+transform = Transform3D(-0.49967086, 0, -0.8662154, 0, 1, 0, 0.8662154, 0, -0.49967086, 10.840904, 1.6766033, -19.097843)
+mesh = ExtResource("77_sp8x8")
+
+[node name="TimberBeam_007" type="MeshInstance3D" parent="." unique_id=1027923562]
+transform = Transform3D(1, 0, 0, 0, 0.975215, 0.2212592, 0, -0.2212592, 0.975215, 17.09145, 8.742281, 74.41492)
+mesh = ExtResource("78_iptdh")
+
+[node name="TimberBeam_008" type="MeshInstance3D" parent="." unique_id=141665054]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -29.79823, 1.6766036, 16.164268)
+mesh = ExtResource("79_ns0py")
+
+[node name="TimberBeam_009" type="MeshInstance3D" parent="." unique_id=1975129045]
+transform = Transform3D(0.970286, 0.060694106, -0.23422489, 0.24064112, -0.34303117, 0.9079766, -0.025237612, -0.9373611, -0.34744394, -24.178928, 1.1864096, -69.12412)
+mesh = ExtResource("80_uoql7")
+
+[node name="TimberBeam_010" type="MeshInstance3D" parent="." unique_id=1333750848]
+transform = Transform3D(0.5838655, 0, -0.81185037, 0, 1, 0, 0.81185037, 0, 0.5838655, 31.820992, 2.6686156, 49.242653)
+mesh = ExtResource("81_e7hxu")
+
+[node name="TimberBeam_011" type="MeshInstance3D" parent="." unique_id=923591589]
+transform = Transform3D(0.5838655, 0, -0.81185037, 0, 1, 0, 0.81185037, 0, 0.5838655, -28.091576, 1.7547851, -7.1158104)
+mesh = ExtResource("82_3d2h4")
+
+[node name="StoneBlock_001" type="MeshInstance3D" parent="." unique_id=1674852083]
+transform = Transform3D(16.483585, 0, 0, 0, 2.13906, 0, 0, 0, 1, 66.6283, 2.00002, -130.3087)
+mesh = ExtResource("83_0413d")
+surface_material_override/0 = ExtResource("399_li0q1")
+
+[node name="StoneBlock_002" type="MeshInstance3D" parent="." unique_id=2111446645]
+transform = Transform3D(19.165607, 0, 0, 0, 2.13906, 0, 0, 0, 1, 127.200935, 2.00002, -130.3087)
+mesh = ExtResource("84_fpb84")
+surface_material_override/0 = ExtResource("399_li0q1")
+
+[node name="BrickBlock_006" type="MeshInstance3D" parent="." unique_id=1757041321]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 62.453247, 0.1287669, -132.31364)
+mesh = ExtResource("85_xp4y1")
+
+[node name="WoodBeam_025" type="MeshInstance3D" parent="." unique_id=562701605]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 87.45337, 16.907524, -131.20404)
+mesh = ExtResource("86_2xp7y")
+
+[node name="WoodPost_003" type="MeshInstance3D" parent="." unique_id=1869708365]
+transform = Transform3D(1, 0, 0, 0, 0.08031981, -0.12797686, 0, 0.12797686, 0.08031981, 87.42409, 13.619291, -130.10748)
+mesh = ExtResource("87_msj7x")
+
+[node name="WoodPost_004" type="MeshInstance3D" parent="." unique_id=1001188127]
+transform = Transform3D(0.024428725, 0, 0, 0, 1, 0, 0, 0, 1, 86.382805, 16.907524, -131.0383)
+mesh = ExtResource("88_48fun")
+
+[node name="WoodPost_005" type="MeshInstance3D" parent="." unique_id=1839197827]
+transform = Transform3D(0.024428725, 0, 0, 0, 1, 0, 0, 0, 1, 103.42285, 16.907524, -131.0383)
+mesh = ExtResource("89_b78ty")
+
+[node name="WoodPost_006" type="MeshInstance3D" parent="." unique_id=417529216]
+transform = Transform3D(1, 0, 0, 0, 0.16555862, -0.4837987, 0, 0.1192547, 0.6716469, 87.45337, 17.53326, -130.65535)
+mesh = ExtResource("90_k6b6w")
+
+[node name="BrickBlock_007" type="MeshInstance3D" parent="." unique_id=1803075376]
+transform = Transform3D(0.67980057, 0, 0, 0, 6.419161, 0, 0, 0, 0.30688357, 95.701485, 7.8837395, -131.87408)
+mesh = ExtResource("91_sldme")
+
+[node name="BrickBlock_008" type="MeshInstance3D" parent="." unique_id=1334646834]
+transform = Transform3D(-0.0022484064, 0, -0.9999975, 0, 1, 0, 0.9999975, 0, -0.0022484064, 49.962334, 0.12876713, -216.07138)
+mesh = ExtResource("92_a73b1")
+
+[node name="StoneBlock_003" type="MeshInstance3D" parent="." unique_id=1510267539]
+transform = Transform3D(16.483585, 0, 0, 0, 1.5285771, 0, 0, 0, 0.7347269, 66.6283, 19.962719, -131.98138)
+mesh = ExtResource("93_4b7xn")
+surface_material_override/0 = ExtResource("399_li0q1")
+
+[node name="StoneBlock_004" type="MeshInstance3D" parent="." unique_id=430902696]
+transform = Transform3D(-16.483585, 0, 0, 0, 1.5285771, 0, 0, 0, 0.7347269, 127.65514, 19.962719, -131.98138)
+mesh = ExtResource("94_afswh")
+surface_material_override/0 = ExtResource("399_li0q1")
+
+[node name="StoneBlock_005" type="MeshInstance3D" parent="." unique_id=489209403]
+transform = Transform3D(16.483585, 0, 0, 0, 1.5285771, 0, 0, 0, 0.7347269, 95.89282, 19.962719, -131.98138)
+mesh = ExtResource("95_n67mg")
+surface_material_override/0 = ExtResource("399_li0q1")
+
+[node name="WoodBeam_026" type="MeshInstance3D" parent="." unique_id=527910638]
+transform = Transform3D(0.29962373, 0, 0, 0, 1, 0, 0, 0, 1, 61.278934, 20.298384, -131.20404)
+mesh = ExtResource("96_mhkw8")
+
+[node name="WoodPost_007" type="MeshInstance3D" parent="." unique_id=863010922]
+transform = Transform3D(0.29962373, 0, 0, 0, 0.08031981, -0.12797686, 0, 0.12797686, 0.08031981, 61.27016, 17.01015, -130.10748)
+mesh = ExtResource("97_jeu1b")
+
+[node name="WoodPost_008" type="MeshInstance3D" parent="." unique_id=1615005776]
+transform = Transform3D(0.0073194243, 0, 0, 0, 1, 0, 0, 0, 1, 60.958164, 20.298384, -131.0383)
+mesh = ExtResource("98_0612m")
+
+[node name="WoodPost_009" type="MeshInstance3D" parent="." unique_id=1055648328]
+transform = Transform3D(0.0073194243, 0, 0, 0, 1, 0, 0, 0, 1, 66.063774, 20.298384, -131.0383)
+mesh = ExtResource("99_gyouv")
+
+[node name="WoodPost_010" type="MeshInstance3D" parent="." unique_id=1107436675]
+transform = Transform3D(0.29962373, 0, 0, 0, 0.16555862, -0.4837987, 0, 0.1192547, 0.6716469, 61.278934, 20.92412, -130.76778)
+mesh = ExtResource("100_i8bql")
+
+[node name="WoodBeam_027" type="MeshInstance3D" parent="." unique_id=980038786]
+transform = Transform3D(0.29962373, 0, 0, 0, 1, 0, 0, 0, 1, 128.37407, 20.298384, -131.20404)
+mesh = ExtResource("101_bxwt4")
+
+[node name="WoodPost_011" type="MeshInstance3D" parent="." unique_id=1293500936]
+transform = Transform3D(0.29962373, 0, 0, 0, 0.08031981, -0.12797686, 0, 0.12797686, 0.08031981, 128.3653, 17.01015, -130.10748)
+mesh = ExtResource("102_cexm0")
+
+[node name="WoodPost_012" type="MeshInstance3D" parent="." unique_id=1497990680]
+transform = Transform3D(0.0073194243, 0, 0, 0, 1, 0, 0, 0, 1, 128.0533, 20.298384, -131.0383)
+mesh = ExtResource("103_b8dwq")
+
+[node name="WoodPost_013" type="MeshInstance3D" parent="." unique_id=663993188]
+transform = Transform3D(0.0073194243, 0, 0, 0, 1, 0, 0, 0, 1, 133.1589, 20.298384, -131.0383)
+mesh = ExtResource("104_bfmnu")
+
+[node name="WoodPost_014" type="MeshInstance3D" parent="." unique_id=677344432]
+transform = Transform3D(0.29962373, 0, 0, 0, 0.16555862, -0.4837987, 0, 0.1192547, 0.6716469, 128.37407, 20.92412, -130.76778)
+mesh = ExtResource("105_stt7d")
+
+[node name="TimberBeam_012" type="MeshInstance3D" parent="." unique_id=1754054420]
+transform = Transform3D(0.11409378, 0, -0.99346995, 0, 1, 0, 0.99346995, 0, 0.11409378, -78.96312, 1.6766036, 23.023613)
+mesh = ExtResource("106_us35a")
+
+[node name="WoodBeam_028" type="MeshInstance3D" parent="." unique_id=28502010]
+transform = Transform3D(-0.014763479, 0.24787097, -0.07229992, -3.1333756, -0.0012704063, -7.829791e-09, 0.0043741064, -0.073437236, -0.2440322, -8.5493965, 0.65060294, -130.63611)
+mesh = ExtResource("107_h23g6")
+
+[node name="WoodBeam_029" type="MeshInstance3D" parent="." unique_id=529422472]
+transform = Transform3D(-0.014763479, 0.24787097, -0.07229992, -3.1333756, -0.0012704063, -7.829791e-09, 0.0043741064, -0.073437236, -0.2440322, -11.13492, 1.711632, -123.06314)
+mesh = ExtResource("108_7c32m")
+
+[node name="WoodBeam_030" type="MeshInstance3D" parent="." unique_id=371200702]
+transform = Transform3D(-0.049972236, 0.24785669, -0.07224336, -3.1309235, -0.001269402, 0.010067824, -0.11446558, -0.07348544, -0.24384119, -12.464407, 1.2509956, -115.92372)
+mesh = ExtResource("109_dr1av")
+
+[node name="WoodBeam_031" type="MeshInstance3D" parent="." unique_id=1937387766]
+transform = Transform3D(-0.014763479, 0.24787097, -0.07229992, -3.1333756, -0.0012704063, -7.829791e-09, 0.0043741064, -0.073437236, -0.2440322, -14.042149, 1.7670352, -109.62877)
+mesh = ExtResource("110_dg8bs")
+
+[node name="WoodBeam_032" type="MeshInstance3D" parent="." unique_id=493154555]
+transform = Transform3D(0.91558003, 0.24722885, 0.0024512985, 0.120313354, -0.0056341393, 0.254269, -2.9942474, 0.07537117, 0.010966467, -9.492365, 3.0114853, -127.474686)
+mesh = ExtResource("111_qh28y")
+
+[node name="BrickBlock_009" type="MeshInstance3D" parent="." unique_id=1067047821]
+transform = Transform3D(0.99983597, 0, -0.018112447, 0, 1, 0, 0.018112447, 0, 0.99983597, -33.78669, 0.12876701, -173.03857)
+mesh = ExtResource("112_q80xd")
+
+[node name="BrickBlock_010" type="MeshInstance3D" parent="." unique_id=167087855]
+transform = Transform3D(-0.041880727, 0, -0.9991227, 0, 1, 0, 0.9991227, 0, -0.041880727, 15.674103, 0.12876701, -256.82562)
+mesh = ExtResource("113_5fuht")
+
+[node name="RoofPanel_005" type="MeshInstance3D" parent="." unique_id=1811542976]
+transform = Transform3D(5.1695538, -1.27674, -0.07410311, 0, 1.6078457, -0.17547116, 3.6719651, 1.7974505, 0.10432561, 3.4140596, 13.328569, 142.64153)
+mesh = ExtResource("114_nd1qq")
+
+[node name="WoodCrate_003" type="MeshInstance3D" parent="." unique_id=1126956941]
+transform = Transform3D(4.3245955, 0, -2.1820467, 0, 1, 0, 3.2519221, 0, 2.9018126, 2.394607, 7.780857, 144.13467)
+mesh = ExtResource("115_8u4ib")
+
+[node name="WoodBeam_033" type="MeshInstance3D" parent="." unique_id=1223487741]
+transform = Transform3D(0.11606722, 0, 0.0872779, 0, 1, 0, 0.08727789, 0, -0.11606722, 2.0964272, 7.9550424, 139.43684)
+mesh = ExtResource("116_rkh18")
+
+[node name="TimberBeam_013" type="MeshInstance3D" parent="." unique_id=1203032451]
+transform = Transform3D(-0.24994254, 0, -0.85847163, 0, 0.89411676, 0, 0.85847163, 0, -0.24994254, -19.6376, 0.98454773, -35.642063)
+mesh = ExtResource("117_iinge")
+
+[node name="TimberBeam_014" type="MeshInstance3D" parent="." unique_id=177652514]
+transform = Transform3D(0.51412785, -0.4214668, -0.7470195, 0.82132494, -0.00907588, 0.5703883, -0.24717966, -0.90679836, 0.3414951, 9.072466, 0.40892255, 2.4618282)
+mesh = ExtResource("118_y8xw6")
+
+[node name="WoodPost_015" type="MeshInstance3D" parent="." unique_id=1293302925]
+transform = Transform3D(0.42487645, 0, 0, 0, 0.42487645, 0, 0, 0, 0.42487645, 103.92874, 20.042004, 19.465805)
+mesh = ExtResource("119_ogrmq")
+
+[node name="BrickTower_001" type="MeshInstance3D" parent="." unique_id=1836782390]
+transform = Transform3D(1, 0, 0, 0, 0.025090635, -0.99968517, 0, 0.99968517, 0.025090635, 65.28114, -0.2520386, -89.483284)
+mesh = ExtResource("120_4xplj")
+
+[node name="WoodDrum_001" type="MeshInstance3D" parent="." unique_id=1227527294]
+transform = Transform3D(0.42487645, 0, 0, 0, 0.42487645, 0, 0, 0, 0.42487645, 103.92874, 20.042004, 19.465805)
+mesh = ExtResource("121_ri2cf")
+
+[node name="WoodPost_016" type="MeshInstance3D" parent="." unique_id=861182209]
+transform = Transform3D(0.42487645, 0, 0, 0, 0.42487645, 0, 0, 0, 0.42487645, 103.92874, 20.042004, 19.465805)
+mesh = ExtResource("122_xrbr8")
+
+[node name="WoodDrum_002" type="MeshInstance3D" parent="." unique_id=343637269]
+transform = Transform3D(0.42487645, 0, 0, 0, 0.42487645, 0, 0, 0, 0.42487645, 105.81733, 20.042004, 22.792177)
+mesh = ExtResource("123_c6lol")
+
+[node name="WoodPost_017" type="MeshInstance3D" parent="." unique_id=94991346]
+transform = Transform3D(0.42487645, 0, 0, 0, 0.42487645, 0, 0, 0, 0.42487645, 105.81733, 20.042004, 22.792177)
+mesh = ExtResource("124_noxyv")
+
+[node name="WoodDrum_003" type="MeshInstance3D" parent="." unique_id=989369849]
+transform = Transform3D(0.42487645, 0, 0, 0, 0.42487645, 0, 0, 0, 0.42487645, 102.40682, 20.042004, 24.7847)
+mesh = ExtResource("125_v87m2")
+
+[node name="WoodPost_018" type="MeshInstance3D" parent="." unique_id=1327610791]
+transform = Transform3D(0.42487645, 0, 0, 0, 0.42487645, 0, 0, 0, 0.42487645, 102.40682, 20.042004, 24.7847)
+mesh = ExtResource("126_842ia")
+
+[node name="WoodDrum_004" type="MeshInstance3D" parent="." unique_id=942350522]
+transform = Transform3D(1.5408803, 0, 0, 0, 0.7671286, 0, 0, 0, 1.5408803, 53.274357, 1.4426752, 35.402966)
+mesh = ExtResource("127_030xc")
+
+[node name="WoodPost_019" type="MeshInstance3D" parent="." unique_id=505116829]
+transform = Transform3D(1.5408803, 0, 0, 0, 0.13703148, 0, 0, 0, 1.5408803, 53.274357, 2.1064708, 35.402966)
+mesh = ExtResource("128_fvagx")
+
+[node name="WoodStump" type="MeshInstance3D" parent="." unique_id=766415660]
+transform = Transform3D(0.90951437, 0, 0, 0, -0.34681705, 0.008556922, 0, -0.0032627329, -0.90957075, 53.288918, 2.353249, 35.40235)
+mesh = ExtResource("129_0rcsk")
+
+[node name="TreeTrunk_001" type="MeshInstance3D" parent="." unique_id=678285297]
+transform = Transform3D(0.33468446, 0, 0, 0, 1, 0, 0, 0, 0.33468446, -66.68769, 1.7773724, 125.74747)
+mesh = ExtResource("130_uisnv")
+
+[node name="PineTree_001" type="MeshInstance3D" parent="." unique_id=699350047]
+transform = Transform3D(1.7037313, 0, 0, 0, 1, 0, 0, 0, 1.7037313, -66.68769, 3.01328, 125.74747)
+mesh = ExtResource("131_xstmw")
+
+[node name="TreeTrunk_002" type="MeshInstance3D" parent="." unique_id=927651621]
+transform = Transform3D(0.33468446, 0, 0, 0, 1, 0, 0, 0, 0.33468446, -58.60672, 1.7903699, 125.60021)
+mesh = ExtResource("132_mrt6h")
+
+[node name="TreeTrunk_003" type="MeshInstance3D" parent="." unique_id=159669340]
+transform = Transform3D(0.33468446, 0, 0, 0, 1, 0, 0, 0, 0.33468446, -58.60815, 6.2631087, 140.76877)
+mesh = ExtResource("133_li6jj")
+
+[node name="TreeTrunk_004" type="MeshInstance3D" parent="." unique_id=112899838]
+transform = Transform3D(0.33468446, 0, 0, 0, 1, 0, 0, 0, 0.33468446, -49.46779, 6.2631087, 140.76877)
+mesh = ExtResource("134_4pbrm")
+
+[node name="TreeTrunk_005" type="MeshInstance3D" parent="." unique_id=1997843715]
+transform = Transform3D(0.2410928, 0, 0, 0, 0.6717522, 0, 0, 0, 0.2410928, -67.92456, 1.7903703, 121.099335)
+mesh = ExtResource("135_40b7j")
+
+[node name="TreeTrunk_006" type="MeshInstance3D" parent="." unique_id=1069788375]
+transform = Transform3D(0.663846, 0, 0, 0, 1.9834981, 0, 0, 0, 0.663846, -66.68769, 3.0770807, 140.40643)
+mesh = ExtResource("136_dighv")
+
+[node name="PineTree_002" type="MeshInstance3D" parent="." unique_id=1304377360]
+transform = Transform3D(3.3793478, 0, 0, 0, 1.9834981, 0, 0, 0, 3.3793478, -66.68769, 4.5966597, 140.40643)
+mesh = ExtResource("137_8e262")
+
+[node name="TreeTrunk_007" type="MeshInstance3D" parent="." unique_id=99613740]
+transform = Transform3D(0.33468446, 0, 0, 0, 1, 0, 0, 0, 0.33468446, -66.68769, 1.7773724, 88.36696)
+mesh = ExtResource("138_k7r1d")
+
+[node name="PineTree_003" type="MeshInstance3D" parent="." unique_id=293425736]
+transform = Transform3D(1.9838609, 0, 0, 0, 1.1644212, 0, 0, 0, 1.9838609, -66.68769, 3.01328, 88.36696)
+mesh = ExtResource("139_irqrf")
+
+[node name="TreeTrunk_008" type="MeshInstance3D" parent="." unique_id=395332581]
+transform = Transform3D(0.33468446, 0, 0, 0, 1, 0, 0, 0, 0.33468446, -33.80636, 1.1261806, 45.57956)
+mesh = ExtResource("140_opnct")
+
+[node name="PineTree_004" type="MeshInstance3D" parent="." unique_id=1362027764]
+transform = Transform3D(1.7037313, 0, 0, 0, 1, 0, 0, 0, 1.7037313, -33.80636, 2.8773348, 45.57956)
+mesh = ExtResource("141_4cp8x")
+
+[node name="TreeTrunk_009" type="MeshInstance3D" parent="." unique_id=1167156562]
+transform = Transform3D(0.33468446, 0, 0, 0, 1, 0, 0, 0, 0.33468446, -83.39913, 1.2365767, 62.668602)
+mesh = ExtResource("142_dvh7y")
+
+[node name="PineTree_005" type="MeshInstance3D" parent="." unique_id=1703734184]
+transform = Transform3D(1.7037313, 0, 0, 0, 1, 0, 0, 0, 1.7037313, -83.39913, 2.472484, 62.668602)
+mesh = ExtResource("143_mhjco")
+
+[node name="TreeTrunk_010" type="MeshInstance3D" parent="." unique_id=1445348147]
+transform = Transform3D(0.2410928, 0, 0, 0, 0.6717522, 0, 0, 0, 0.2410928, 11.244133, 1.3630092, -30.932226)
+mesh = ExtResource("144_1fctp")
+
+[node name="TreeTrunk_011" type="MeshInstance3D" parent="." unique_id=126626565]
+transform = Transform3D(0.663846, 0, 0, 0, 1.9834981, 0, 0, 0, 0.663846, -53.33779, 2.7316642, 36.30452)
+mesh = ExtResource("145_6aht2")
+
+[node name="PineTree_006" type="MeshInstance3D" parent="." unique_id=645788952]
+transform = Transform3D(3.3793478, 0, 0, 0, 1.9834981, 0, 0, 0, 3.3793478, -53.33779, 4.251243, 36.30452)
+mesh = ExtResource("146_xxkbd")
+
+[node name="TreeTrunk_012" type="MeshInstance3D" parent="." unique_id=1112538683]
+transform = Transform3D(-0.3199094, 0.040488265, -0.88920027, 0.018004943, 2.8232248, 0.0079217795, 0.88912123, -0.042603217, -0.32009822, -18.864521, 2.4100025, -13.382828)
+mesh = ExtResource("147_ln2mf")
+
+[node name="PineTree_007" type="MeshInstance3D" parent="." unique_id=1557465158]
+transform = Transform3D(-1.628518, 0.04048827, -4.526527, 0.091655254, 2.8232248, 0.040326294, 4.526125, -0.04260322, -1.629479, -18.8335, 4.5729046, -13.415466)
+mesh = ExtResource("148_rv7rk")
+
+[node name="TreeTrunk_013" type="MeshInstance3D" parent="." unique_id=1890767233]
+transform = Transform3D(0.3298158, 0.10753824, 0.04404365, -0.033592418, 0.9931419, -0.02006719, -0.045899577, 0.04587783, 0.33116636, -34.94532, 6.2814727, 52.294033)
+mesh = ExtResource("149_ys2vj")
+
+[node name="TreeTrunk_014" type="MeshInstance3D" parent="." unique_id=1646867647]
+transform = Transform3D(0.33468446, 0, 0, 0, 1, 0, 0, 0, 0.33468446, -7.978878, 5.7269683, -50.25859)
+mesh = ExtResource("150_kyw6m")
+
+[node name="TreeTrunk_015" type="MeshInstance3D" parent="." unique_id=1438563969]
+transform = Transform3D(0.663846, 0, 0, 0, 2.8075557, 0, 0, 0, 0.663846, -32.9301, 5.0120063, 35.17633)
+mesh = ExtResource("151_v0ape")
+
+[node name="PineTree_008" type="MeshInstance3D" parent="." unique_id=836304006]
+transform = Transform3D(3.3793478, 0, 0, 0, 1.9834981, 0, 0, 0, 3.3793478, -32.9301, 7.5713286, 35.17633)
+mesh = ExtResource("152_ij07w")
+
+[node name="TreeTrunk_016" type="MeshInstance3D" parent="." unique_id=1723054419]
+transform = Transform3D(-0.13012196, -0.048208762, -0.30793124, -0.056462318, 0.98547095, 0.0065774545, 0.3031402, 0.1628585, -0.13095339, -34.336105, 1.0466002, 88.602295)
+mesh = ExtResource("153_c3ce7")
+
+[node name="TreeTrunk_017" type="MeshInstance3D" parent="." unique_id=373936505]
+transform = Transform3D(0.15821703, 0.112208135, 0.29252478, -0.0022109735, 0.9922832, -0.04143937, -0.29491726, 0.052758276, 0.15724419, -13.724218, 5.7031355, 0.51210904)
+mesh = ExtResource("154_3qg0l")
+
+[node name="TreeTrunk_018" type="MeshInstance3D" parent="." unique_id=1240025676]
+transform = Transform3D(0.2410928, 0, 0, 0, 0.6717522, 0, 0, 0, 0.2410928, -75.070114, 1.4131802, 99.35592)
+mesh = ExtResource("155_8d0w0")
+
+[node name="TreeTrunk_019" type="MeshInstance3D" parent="." unique_id=2078140891]
+transform = Transform3D(0.2410928, 0, 0, 0, 0.6717522, 0, 0, 0, 0.2410928, -41.706596, 1.4131802, 90.91695)
+mesh = ExtResource("156_v4vc4")
+
+[node name="TreeTrunk_020" type="MeshInstance3D" parent="." unique_id=2106024420]
+transform = Transform3D(0.45940277, 0, 0, 0, 1.2800251, 0, 0, 0, 0.45940277, -63.625984, 0.8066281, 52.42586)
+mesh = ExtResource("157_xrrl0")
+
+[node name="TreeTrunk_021" type="MeshInstance3D" parent="." unique_id=1915565844]
+transform = Transform3D(0.33468446, 0, 0, 0, 1, 0, 0, 0, 0.33468446, -58.60672, 1.7903699, 125.60021)
+mesh = ExtResource("158_capqa")
+
+[node name="TreeTrunk_022" type="MeshInstance3D" parent="." unique_id=733382746]
+transform = Transform3D(0.33468446, 0, 0, 0, 1, 0, 0, 0, 0.33468446, -49.741188, 1.7903699, 125.60021)
+mesh = ExtResource("159_wfprn")
+
+[node name="TreeTrunk_023" type="MeshInstance3D" parent="." unique_id=2062460430]
+transform = Transform3D(0.33468446, 0, 0, 0, 1, 0, 0, 0, 0.33468446, -49.741188, 1.3633778, 48.66121)
+mesh = ExtResource("160_63ix4")
+
+[node name="TreeTrunk_024" type="MeshInstance3D" parent="." unique_id=2142178867]
+transform = Transform3D(0.7595275, 0, 0, 0, 1.5139154, 0, 0, 0, 0.50668395, -46.844852, -0.18168497, 89.85474)
+mesh = ExtResource("161_d1o5f")
+
+[node name="TreeTrunk_025" type="MeshInstance3D" parent="." unique_id=1383739996]
+transform = Transform3D(0.663846, 0, 0, 0, 1.9834981, 0, 0, 0, 0.663846, 19.04596, 6.2586555, 56.197586)
+mesh = ExtResource("162_fc8cr")
+
+[node name="PineTree_009" type="MeshInstance3D" parent="." unique_id=726631385]
+transform = Transform3D(3.3793478, 0, 0, 0, 1.9834981, 0, 0, 0, 3.3793478, 19.04596, 7.7782345, 56.197586)
+mesh = ExtResource("163_b15hx")
+
+[node name="TreeTrunk_026" type="MeshInstance3D" parent="." unique_id=1944441585]
+transform = Transform3D(0.119822875, 0.9253522, 0.04173083, -9.974374e-09, 0.13353872, -0.3316869, -0.31249988, 0.3548109, 0.016001001, -65.408615, 0.28591204, 66.63719)
+mesh = ExtResource("164_ishqk")
+
+[node name="TreeTrunk_027" type="MeshInstance3D" parent="." unique_id=783212367]
+transform = Transform3D(0.33468446, 0, 0, 0, 1, 0, 0, 0, 0.33468446, -57.56461, 5.544184, 92.76361)
+mesh = ExtResource("165_g4grt")
+
+[node name="TreeTrunk_028" type="MeshInstance3D" parent="." unique_id=574020894]
+transform = Transform3D(0.33468446, 0, 0, 0, 1, 0, 0, 0, 0.33468446, -79.8328, 5.251959, 92.471405)
+mesh = ExtResource("166_pxwtc")
+
+[node name="TreeTrunk_029" type="MeshInstance3D" parent="." unique_id=139032058]
+transform = Transform3D(0.33468446, 0, 0, 0, 1, 0, 0, 0, 0.33468446, 40.517174, 1.1087761, -7.8413105)
+mesh = ExtResource("167_mx5a3")
+
+[node name="TreeTrunk_030" type="MeshInstance3D" parent="." unique_id=240687852]
+transform = Transform3D(0.663846, 0, 0, 0, 1.9834981, 0, 0, 0, 0.663846, -54.643894, 2.019619, 52.851112)
+mesh = ExtResource("168_j33bw")
+
+[node name="PineTree_010" type="MeshInstance3D" parent="." unique_id=1759264899]
+transform = Transform3D(2.1394958, 0, 0, 0, 1.2557707, 0, 0, 0, 2.1394958, -54.643894, 3.539198, 52.851112)
+mesh = ExtResource("169_fah4w")
+
+[node name="TreeTrunk_031" type="MeshInstance3D" parent="." unique_id=2027181617]
+transform = Transform3D(0.33468446, 0, 0, 0, 1, 0, 0, 0, 0.33468446, -58.60815, 4.8403463, 47.88186)
+mesh = ExtResource("170_unnjv")
+
+[node name="TreeTrunk_032" type="MeshInstance3D" parent="." unique_id=873472591]
+transform = Transform3D(0.33468446, 0, 0, 0, 1, 0, 0, 0, 0.33468446, -54.847786, 1.1470041, 84.90451)
+mesh = ExtResource("171_23usd")
+
+[node name="TreeTrunk_033" type="MeshInstance3D" parent="." unique_id=213118433]
+transform = Transform3D(0.33468446, 0, 0, 0, 1, 0, 0, 0, 0.33468446, -54.847786, 1.1470041, 84.90451)
+mesh = ExtResource("172_6rcp0")
+
+[node name="TreeTrunk_034" type="MeshInstance3D" parent="." unique_id=2061868946]
+transform = Transform3D(-0.18190165, -0.111006945, -0.27846935, -0.016162531, 0.99371046, -0.03381378, 0.28047147, -0.014730445, -0.18255174, -72.51561, 1.1761729, 61.138813)
+mesh = ExtResource("173_p4qap")
+
+[node name="TreeTrunk_035" type="MeshInstance3D" parent="." unique_id=158542601]
+transform = Transform3D(-0.18190165, -0.111006945, -0.27846935, -0.016162531, 0.99371046, -0.03381378, 0.28047147, -0.014730445, -0.18255174, -72.51561, 1.1761729, 61.138813)
+mesh = ExtResource("174_sgpi4")
+
+[node name="TreeTrunk_036" type="MeshInstance3D" parent="." unique_id=1703681201]
+transform = Transform3D(-0.18190165, -0.111006945, -0.27846935, -0.016162531, 0.99371046, -0.03381378, 0.28047147, -0.014730445, -0.18255174, 6.215322, 3.405662, 24.525646)
+mesh = ExtResource("175_1c4tq")
+
+[node name="TreeTrunk_037" type="MeshInstance3D" parent="." unique_id=832375774]
+transform = Transform3D(-0.18190165, -0.111006945, -0.27846935, -0.016162531, 0.99371046, -0.03381378, 0.28047147, -0.014730445, -0.18255174, 6.215322, 3.405662, 24.525646)
+mesh = ExtResource("176_61dcy")
+
+[node name="TreeTrunk_038" type="MeshInstance3D" parent="." unique_id=1846813498]
+transform = Transform3D(0.7521542, 0, 0, 0, 2.247353, 0, 0, 0, 0.7521542, -36.911415, 7.884712, -4.9233027)
+mesh = ExtResource("177_8x4h7")
+
+[node name="TreeTrunk_039" type="MeshInstance3D" parent="." unique_id=688075327]
+transform = Transform3D(1.4129136, 0, 0, 0, 4.221629, 0, 0, 0, 1.4129136, 45.57738, 8.409837, 71.48977)
+mesh = ExtResource("178_1smvf")
+
+[node name="PineTree_011" type="MeshInstance3D" parent="." unique_id=1962545549]
+transform = Transform3D(8.575291, 0, 0, 0, 5.0332413, 0, 0, 0, 8.575291, 45.57738, 13.479943, 71.48977)
+mesh = ExtResource("179_sv0pj")
+
+[node name="TreeTrunk_040" type="MeshInstance3D" parent="." unique_id=1443052326]
+transform = Transform3D(0.20200105, 0, 0, 0, 0.6035567, 0, 0, 0, 0.20200105, -91.42621, 5.958446, 137.56454)
+mesh = ExtResource("180_4stc6")
+
+[node name="TreeTrunk_041" type="MeshInstance3D" parent="." unique_id=1401286058]
+transform = Transform3D(0.20200105, 0, 0, 0, 0.6035567, 0, 0, 0, 0.20200105, -90.873535, 6.012667, 145.04042)
+mesh = ExtResource("181_fdt5p")
+
+[node name="TreeTrunk_042" type="MeshInstance3D" parent="." unique_id=1963354953]
+transform = Transform3D(0.20200105, 0, 0, 0, 0.6035567, 0, 0, 0, 0.20200105, -91.42621, 5.958446, 124.69238)
+mesh = ExtResource("182_p8gt7")
+
+[node name="TreeTrunk_043" type="MeshInstance3D" parent="." unique_id=1791283822]
+transform = Transform3D(-0.008448213, 0, -0.20204236, 0, 0.6035567, 0, 0.3262371, 0, -0.0052320748, -7.6405087, 1.9111423, 51.976547)
+mesh = ExtResource("183_oknes")
+
+[node name="WoodPin" type="MeshInstance3D" parent="." unique_id=34646650]
+transform = Transform3D(0.90951437, 0, 0, 0, -0.34681705, 0.008556922, 0, -0.0032627329, -0.90957075, 53.288918, 2.353249, 35.40235)
+mesh = ExtResource("184_5t1io")
+
+[node name="TreeTrunk_044" type="MeshInstance3D" parent="." unique_id=816360327]
+transform = Transform3D(1.1872549, -6.3235326e-08, 0.7659963, 0.063003555, 4.207325, -0.097652264, -0.7634008, 0.34723094, 1.1832323, -29.52555, 3.7978537, -49.2068)
+mesh = ExtResource("185_wulw0")
+
+[node name="PineTree_012" type="MeshInstance3D" parent="." unique_id=1033278502]
+transform = Transform3D(7.2057185, -1.575565e-08, 4.649004, 0.38238284, 5.016187, -0.5926739, -4.6332517, 0.41398656, 7.1813035, -29.52555, 8.850781, -48.789783)
+mesh = ExtResource("186_ol0bo")
+
+[node name="TreeTrunk_045" type="MeshInstance3D" parent="." unique_id=1473670348]
+transform = Transform3D(1.1872549, -6.3235326e-08, 0.7659963, 0.063003555, 4.207325, -0.097652264, -0.7634008, 0.34723094, 1.1832323, -73.961685, 3.7978537, -16.057274)
+mesh = ExtResource("187_sudpl")
+
+[node name="PineTree_013" type="MeshInstance3D" parent="." unique_id=1771519991]
+transform = Transform3D(4.0686793, 3.602727e-09, 2.625042, 0.21591094, 2.83237, -0.33465093, -2.6161473, 0.23375586, 4.054894, -73.961685, 5.6882563, -15.640259)
+mesh = ExtResource("188_xhu2n")
+
+[node name="TreeTrunk_046" type="MeshInstance3D" parent="." unique_id=652143692]
+transform = Transform3D(0.33468446, 0, 0, 0, 1, 0, 0, 0, 0.33468446, -37.097458, 4.3417387, 10.747284)
+mesh = ExtResource("189_cxjvt")
+
+[node name="TreeTrunk_047" type="MeshInstance3D" parent="." unique_id=1446079566]
+transform = Transform3D(1.1872549, -6.3235326e-08, 0.7659963, 0.063003555, 4.207325, -0.097652264, -0.7634008, 0.34723094, 1.1832323, -150.98792, 4.511643, -91.743286)
+mesh = ExtResource("190_vaecx")
+
+[node name="PineTree_014" type="MeshInstance3D" parent="." unique_id=1191362149]
+transform = Transform3D(7.2057185, -1.575565e-08, 4.649004, 0.38238284, 5.016187, -0.5926739, -4.6332517, 0.41398656, 7.1813035, -150.98792, 9.56457, -91.32626)
+mesh = ExtResource("191_rbwqw")
+
+[node name="BrickTower_002" type="MeshInstance3D" parent="." unique_id=2041694956]
+transform = Transform3D(3.994895, 0, 0, 0, 3.994895, 0, 0, 0, 3.994895, -126.7875, 19.200844, -135.51402)
+mesh = ExtResource("192_dam2w")
+
+[node name="WoodDrum_005" type="MeshInstance3D" parent="." unique_id=575547418]
+transform = Transform3D(3.994895, 0, 0, 0, 3.994895, 0, 0, 0, 3.994895, -126.7875, 19.200844, -135.51402)
+mesh = ExtResource("193_c2lch")
+
+[node name="WoodPost_020" type="MeshInstance3D" parent="." unique_id=880376250]
+transform = Transform3D(3.994895, 0, 0, 0, 3.994895, 0, 0, 0, 3.994895, -126.7875, 19.200844, -135.51402)
+mesh = ExtResource("194_q8gdw")
+
+[node name="WoodPost_021" type="MeshInstance3D" parent="." unique_id=545175167]
+transform = Transform3D(2.9995518, 0, 0, 0, 5.207057, 0, 0, 0, 2.9995518, -126.7875, 24.300615, -135.51402)
+mesh = ExtResource("195_ddsd5")
+
+[node name="TreeTrunk_048" type="MeshInstance3D" parent="." unique_id=1919479808]
+transform = Transform3D(0.09233001, 0, -0.74646574, 0, 2.247353, 0, 0.74646574, 0, 0.09233001, -55.4339, 7.884712, 13.637623)
+mesh = ExtResource("196_jsop1")
+
+[node name="TreeTrunk_049" type="MeshInstance3D" parent="." unique_id=294505860]
+transform = Transform3D(-0.3687973, 0.0466756, -1.025086, 0.020756423, 3.2546637, 0.009132369, 1.024995, -0.049113758, -0.36901498, -89.01005, 2.108895, -0.128438)
+mesh = ExtResource("197_a2p6j")
+
+[node name="PineTree_015" type="MeshInstance3D" parent="." unique_id=803555251]
+transform = Transform3D(-1.8773847, 0.0466756, -5.2182617, 0.10566182, 3.2546637, 0.04648887, 5.2177978, -0.049113758, -1.8784928, -88.97429, 4.6023283, -0.16606617)
+mesh = ExtResource("198_r5pe8")
+
+[node name="TreeTrunk_050" type="MeshInstance3D" parent="." unique_id=1245706795]
+transform = Transform3D(0.33468446, 0, 0, 0, 1, 0, 0, 0, 0.33468446, 26.030773, 10.862591, 75.5463)
+mesh = ExtResource("199_04yf0")
+
+[node name="TreeTrunk_051" type="MeshInstance3D" parent="." unique_id=1575596861]
+transform = Transform3D(-0.6178869, 0, 0.42889586, 0, 2.247353, 0, -0.42889586, 0, -0.6178869, -8.061861, 7.884716, 91.69809)
+mesh = ExtResource("200_h0ei7")
+
+[node name="HexIslandBase" type="MeshInstance3D" parent="." unique_id=737912520]
+mesh = ExtResource("201_k2khh")
+
+[node name="HexIslandSurfaceCopy" type="MeshInstance3D" parent="." unique_id=271278379]
+mesh = ExtResource("203_ent15")
+surface_material_override/0 = SubResource("StandardMaterial3D_bq5g2")
+
+[node name="HexIslandRockSpire" type="MeshInstance3D" parent="." unique_id=1353978170]
+transform = Transform3D(1.0111164, 0, 0, 0, 1.0111164, 0, 0, 0, 1.0111164, 91.79052, -0.13871482, 7.6786246)
+mesh = ExtResource("204_4kdyy")
+
+[node name="HexTileGuide_02" type="MeshInstance3D" parent="." unique_id=864645518]
+transform = Transform3D(3.301962, 0, 0, 0, 3.301962, 0, 0, 0, 3.301962, 75.07354, -227.98329, 140.70886)
+mesh = ExtResource("207_ap756")
+
+[node name="SnowPatch_001" type="MeshInstance3D" parent="." unique_id=1784759694]
+transform = Transform3D(107.30252, 0, 0, 0, 28.088951, 0, 0, 0, 109.532265, 1.474235, -2.8784838, -1.1564636)
+mesh = ExtResource("209_owndy")
+surface_material_override/0 = SubResource("StandardMaterial3D_abopq")
+
+[node name="RoofBoard_001" type="MeshInstance3D" parent="." unique_id=223621099]
+transform = Transform3D(0.67340004, -0.7097994, 0.20668143, -5.9604645e-08, 0.27957183, 0.9601248, -0.7392783, -0.6465481, 0.18826365, 104.57529, 21.35617, 15.72471)
+mesh = ExtResource("210_mrc3v")
+
+[node name="WoodBeam_034" type="MeshInstance3D" parent="." unique_id=404666837]
+transform = Transform3D(0.052502155, -0.9986208, 0, 0.9986208, 0.052502155, 0, 0, 0, -0.13707784, 104.10384, 20.552614, 16.344215)
+mesh = ExtResource("211_bbaq0")
+
+[node name="RedPanel_001" type="MeshInstance3D" parent="." unique_id=1121074240]
+transform = Transform3D(1.6272542, -0.12316764, 0.03586433, -6.0808025e-09, 0.45634624, 1.5672147, -0.12828295, -1.5623672, 0.45493484, 52.953476, 3.4320848, 29.144526)
+mesh = ExtResource("212_ni6ac")
+
+[node name="WoodSlat_001" type="MeshInstance3D" parent="." unique_id=784387847]
+transform = Transform3D(0.08567996, -1.6296749, -0.0048105107, 1.6300516, 0.085699774, 2.3795407e-10, -0.0018424785, 0.03504488, -0.22370082, 51.700417, 2.1204374, 29.355711)
+mesh = ExtResource("213_pic2j")
+
+[node name="WoodSlat_002" type="MeshInstance3D" parent="." unique_id=2107322175]
+transform = Transform3D(0.052661736, -2.0032163, 0, 1.001656, 0.10531843, 0, 0, 0, -0.27533916, 52.174164, 1.2878196, 34.97758)
+mesh = ExtResource("214_v1v1a")
+
+[node name="WoodSlat_003" type="MeshInstance3D" parent="." unique_id=355136912]
+transform = Transform3D(0.052661736, -2.0032163, 0, 1.001656, 0.10531843, 0, 0, 0, -0.27533916, 53.44331, 1.2878196, 36.434288)
+mesh = ExtResource("215_a0lmu")
+
+[node name="WoodSlat_004" type="MeshInstance3D" parent="." unique_id=917699352]
+transform = Transform3D(0.052661736, -2.0032163, 0, 1.001656, 0.10531843, 0, 0, 0, -0.27533916, 53.44331, 1.2878196, 34.08127)
+mesh = ExtResource("216_yrwob")
+
+[node name="WoodSlat_005" type="MeshInstance3D" parent="." unique_id=1295600557]
+transform = Transform3D(0, 1, 0, -2.1809342, 0, 0, 0, 0, 0.24367666, 104.09146, 31.79157, 2.99442)
+mesh = ExtResource("217_8redi")
+
+[node name="RedPanel_002" type="MeshInstance3D" parent="." unique_id=1142277454]
+transform = Transform3D(0.016295442, -1.0447673, 0, 0.7300322, 0.02332081, 0, 0, 0, 1.0451608, 104.09146, 33.23876, 4.186867)
+mesh = ExtResource("218_4btcu")
+
+[node name="SnowPatch_002" type="MeshInstance3D" parent="." unique_id=1165649198]
+transform = Transform3D(4.379929, 0, 0, 0, 4.379929, 0, 0, 0, 7.419054, 73.46521, -0.001881063, 62.841824)
+mesh = ExtResource("219_5sq4s")
+surface_material_override/0 = ExtResource("222_wufuq")
+
+[node name="WoodTwig_001" type="MeshInstance3D" parent="." unique_id=165269531]
+transform = Transform3D(0.016527832, 0.20872638, 0.9778344, -0.9968796, 0.07893717, 0, -0.07718748, -0.9747832, 0.20937967, 14.564804, -2.7152748, -95.975296)
+mesh = ExtResource("220_j0001")
+
+[node name="WoodTwig_002" type="MeshInstance3D" parent="." unique_id=690912373]
+transform = Transform3D(0.050831478, 0.3652633, -0.9314052, -1.7636456, 0.079462536, -6.5289694e-09, 0.13007349, 0.9346784, 0.36398417, 14.072673, -2.7152748, -95.975296)
+mesh = ExtResource("221_faxjg")
+
+[node name="WoodTwig_003" type="MeshInstance3D" parent="." unique_id=1817905801]
+transform = Transform3D(-0.33478656, 0.36514768, 1.5765541, -1.613253, 0.051592473, -0.35452905, -0.12755631, -1.6108826, 0.34601158, 35.894516, -2.0389583, -91.377716)
+mesh = ExtResource("222_6hax7")
+
+[node name="GrassPatch_011" type="MeshInstance3D" parent="." unique_id=443518174]
+transform = Transform3D(0.08400199, 0.60361737, -1.5391984, -2.9145217, 0.13131618, -1.376259e-07, 0.21495353, 1.5446073, 0.6015036, 35.070286, -2.7152748, -91.377716)
+mesh = ExtResource("223_hprkq")
+
+[node name="WoodTwig_004" type="MeshInstance3D" parent="." unique_id=721340910]
+transform = Transform3D(0.7470785, 0.2527727, 1.4522111, -1.4685167, 0.26851553, 0.7087286, -0.12755647, -1.6108826, 0.34601152, 34.69524, -2.1271608, -91.377716)
+mesh = ExtResource("224_ofxjs")
+
+[node name="WoodBoard_001" type="MeshInstance3D" parent="." unique_id=295389498]
+transform = Transform3D(0.49412027, 0.34268764, -8.62236e-05, 7.686423e-09, -0.000469086, -0.7646108, -0.1480633, 1.143625, -0.00028778703, -56.769978, 1.3221748, -35.765373)
+mesh = ExtResource("225_dean0")
+
+[node name="WoodSlat_006" type="MeshInstance3D" parent="." unique_id=1259760468]
+transform = Transform3D(0.44654164, 0.30969045, -7.793102e-05, 0, -0.00042391795, -0.6909867, -0.13380636, 1.0335059, -0.00026007317, -56.739815, 1.3221748, -35.664703)
+mesh = ExtResource("226_xipph")
+
+[node name="WoodBoard_002" type="MeshInstance3D" parent="." unique_id=826500569]
+transform = Transform3D(0.9591342, 0.2828189, 0.008658767, -0.0019417554, 0.037179828, -0.99930674, -0.2829448, 0.9584525, 0.036209583, -53.100098, 4.0051703, -36.82352)
+mesh = ExtResource("227_p16iy")
+
+[node name="SnowPatch_003" type="MeshInstance3D" parent="." unique_id=1737849742]
+transform = Transform3D(0.9591342, 0.2828189, 0.008658767, -0.0019417554, 0.037179828, -0.99930674, -0.2829448, 0.9584525, 0.036209583, -53.100098, 4.0051703, -36.67663)
+mesh = ExtResource("228_s8pmq")
+
+[node name="WoodBoard_003" type="MeshInstance3D" parent="." unique_id=1465731202]
+transform = Transform3D(2.2137878, 0, 0, 0, 0.0072831763, -3.2100682, 0, 1.2080239, 0.019353501, 62.67331, 1.514815, -128.97821)
+mesh = ExtResource("229_ij7g5")
+
+[node name="WoodBeam_035" type="MeshInstance3D" parent="." unique_id=1825501287]
+transform = Transform3D(2.2137878, 0, 0, 0, 0.0072831763, -3.2100682, 0, 1.2080239, 0.019353501, 62.67331, 1.514815, -128.97821)
+mesh = ExtResource("230_s4iq5")
+
+[node name="RedPanel_003" type="MeshInstance3D" parent="." unique_id=799335704]
+transform = Transform3D(8.242364, 0.5645962, -2.4014875e-07, 2.976149e-07, -1.1920929e-07, -5.623138, -5.638226, 0.8253673, -6.4788514e-07, -28.386732, 3.6318123, -142.71416)
+mesh = ExtResource("231_05ilx")
+
+[node name="WoodPlank_001" type="MeshInstance3D" parent="." unique_id=1898535420]
+transform = Transform3D(8.242364, 0.5645962, -2.4014875e-07, 2.976149e-07, -1.1920929e-07, -5.623138, -5.638226, 0.8253673, -6.4788514e-07, -28.386732, 3.6318123, -142.71416)
+mesh = ExtResource("232_i2quq")
+
+[node name="WoodPlank_002" type="MeshInstance3D" parent="." unique_id=1877731490]
+transform = Transform3D(8.242364, 0.5645962, -2.4014875e-07, 2.976149e-07, -1.1920929e-07, -5.623138, -5.638226, 0.8253673, -6.4788514e-07, -28.386732, 3.6318123, -142.71416)
+mesh = ExtResource("233_kn378")
+
+[node name="WoodPlank_003" type="MeshInstance3D" parent="." unique_id=1421054086]
+transform = Transform3D(8.242364, 0.5645962, -2.4014875e-07, 2.976149e-07, -1.1920929e-07, -5.623138, -5.638226, 0.8253673, -6.4788514e-07, -28.386732, 3.6318123, -142.71416)
+mesh = ExtResource("234_j7lw0")
+
+[node name="WoodPlank_004" type="MeshInstance3D" parent="." unique_id=625102932]
+transform = Transform3D(6.4488235, 0.44173986, 1.4805579e-07, 0, 4.663466e-08, -4.399541, -4.411346, 0.6457671, 2.1643862e-07, -28.386732, 13.472672, -142.71416)
+mesh = ExtResource("235_erjaa")
+
+[node name="WoodPlank_005" type="MeshInstance3D" parent="." unique_id=1000945019]
+transform = Transform3D(1.3757045, 0.93341637, -0.016571755, -0.008883188, -0.01642263, -1.6624545, -0.93352115, 1.3757062, -0.008601782, -21.446152, 3.5466797, -147.00407)
+mesh = ExtResource("236_m6lcc")
+
+[node name="SnowPatch_004" type="MeshInstance3D" parent="." unique_id=1012680240]
+transform = Transform3D(1.3757045, 0.93341637, -0.016571755, -0.008883188, -0.01642263, -1.6624545, -0.93352115, 1.3757062, -0.008601782, -21.372005, 3.5358956, -146.77164)
+mesh = ExtResource("237_8oxqv")
+
+[node name="WoodPlank_006" type="MeshInstance3D" parent="." unique_id=1914559845]
+transform = Transform3D(1.3757045, 0.93341637, -0.016571755, -0.008883188, -0.01642263, -1.6624545, -0.93352115, 1.3757062, -0.008601782, -34.45941, 3.5466797, -138.1023)
+mesh = ExtResource("238_u0bqy")
+
+[node name="SnowPatch_005" type="MeshInstance3D" parent="." unique_id=1199102050]
+transform = Transform3D(1.3757045, 0.93341637, -0.016571755, -0.008883188, -0.01642263, -1.6624545, -0.93352115, 1.3757062, -0.008601782, -34.38527, 3.5358956, -137.86986)
+mesh = ExtResource("239_xbmww")
+
+[node name="WoodBeam_036" type="MeshInstance3D" parent="." unique_id=1386800110]
+transform = Transform3D(0.65069556, 0.5045698, 0.008083585, 6.7392776e-08, 0.0037197508, -1.6395004, -0.9246591, 0.3550729, 0.0056884126, -123.45767, 17.762346, -133.35483)
+mesh = ExtResource("240_12tct")
+
+[node name="WoodBeam_037" type="MeshInstance3D" parent="." unique_id=1017302610]
+transform = Transform3D(0.36164507, 0.28043094, 0.0044926517, 1.8727855e-08, 0.002067351, -0.9112051, -0.51390916, 0.19734317, 0.0031615086, -124.16518, 23.831291, -133.80385)
+mesh = ExtResource("241_423gp")
+
+[node name="Label3D" type="Label3D" parent="." unique_id=54029747]
+transform = Transform3D(-0.3552476, 0.03869828, -0.6572506, -0.010422357, 0.746398, 0.049580533, 0.65830624, 0.03270012, -0.35389295, -130.03604, 23.810402, -136.76863)
+text = "FUCK YOU DANIEL, COCKSUCKER!"
+
+[node name="WindmillCenter" type="Node3D" parent="." unique_id=1851445946]
+transform = Transform3D(0, 0.528997, 0.528997, 0.7481153, 0, 0, 0, 0.528997, -0.528997, -123.74694, 24.5, -132.47343)
+script = ExtResource("242_sxp34")
+
+[node name="Windmill" type="MeshInstance3D" parent="WindmillCenter" unique_id=1349092423]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.496402, 0.0548, 1.157269)
+mesh = ExtResource("242_xhu6c")
+
+[node name="RedBerry_001" type="MeshInstance3D" parent="." unique_id=921559472]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -91.873, 7.884039, 133.10182)
+mesh = ExtResource("243_yyaxk")
+
+[node name="RedBerry_002" type="MeshInstance3D" parent="." unique_id=169823070]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -91.873, 7.490769, 134.35213)
+mesh = ExtResource("244_p28um")
+
+[node name="RedBerry_003" type="MeshInstance3D" parent="." unique_id=1006034889]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -90.05817, 7.4978113, 134.35176)
+mesh = ExtResource("245_bntq3")
+
+[node name="RedBerry_004" type="MeshInstance3D" parent="." unique_id=1004638736]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -90.9078, 7.263431, 135.08537)
+mesh = ExtResource("246_grky2")
+
+[node name="RedBerry_005" type="MeshInstance3D" parent="." unique_id=890458261]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -90.9078, 8.087714, 134.35176)
+mesh = ExtResource("247_qv2bf")
+
+[node name="RedBerry_006" type="MeshInstance3D" parent="." unique_id=713867200]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -90.98111, 8.096665, 132.70787)
+mesh = ExtResource("248_v2w75")
+
+[node name="RedBerry_007" type="MeshInstance3D" parent="." unique_id=731552036]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -90.9078, 7.263431, 132.10735)
+mesh = ExtResource("249_a74hq")
+
+[node name="RedBerry_008" type="MeshInstance3D" parent="." unique_id=1376027265]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -91.99014, 7.263431, 133.4926)
+mesh = ExtResource("250_rb4ui")
+
+[node name="RedBerry_009" type="MeshInstance3D" parent="." unique_id=2048060872]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -90.98111, 8.366091, 133.4926)
+mesh = ExtResource("251_hukaf")
+
+[node name="RedBerry_010" type="MeshInstance3D" parent="." unique_id=849167972]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -91.873, 7.884039, 124.33739)
+mesh = ExtResource("252_phf64")
+
+[node name="RedBush_001" type="MeshInstance3D" parent="." unique_id=836339018]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -90.9078, 7.263431, 142.53043)
+mesh = ExtResource("253_lw5gd")
+
+[node name="RedBerry_011" type="MeshInstance3D" parent="." unique_id=1515900916]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -91.873, 7.490769, 125.58769)
+mesh = ExtResource("254_0fmsp")
+
+[node name="RedBerry_012" type="MeshInstance3D" parent="." unique_id=386097742]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -91.873, 7.884039, 137.20955)
+mesh = ExtResource("255_vdueb")
+
+[node name="RedBerry_013" type="MeshInstance3D" parent="." unique_id=1617643284]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -91.873, 7.490769, 138.45985)
+mesh = ExtResource("256_1xjs0")
+
+[node name="RedBerry_014" type="MeshInstance3D" parent="." unique_id=927727137]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -90.05817, 7.4978113, 138.45949)
+mesh = ExtResource("257_xagw0")
+
+[node name="RedBerry_015" type="MeshInstance3D" parent="." unique_id=957096920]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -90.9078, 7.263431, 139.1931)
+mesh = ExtResource("258_tag1e")
+
+[node name="RedBerry_016" type="MeshInstance3D" parent="." unique_id=168014129]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -90.9078, 8.087714, 138.45949)
+mesh = ExtResource("259_o6j06")
+
+[node name="RedBerry_017" type="MeshInstance3D" parent="." unique_id=1494975722]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -90.98111, 8.096665, 136.8156)
+mesh = ExtResource("260_sxbyd")
+
+[node name="RedBerry_018" type="MeshInstance3D" parent="." unique_id=904775931]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -90.9078, 7.263431, 136.21507)
+mesh = ExtResource("261_tise5")
+
+[node name="RedBerry_019" type="MeshInstance3D" parent="." unique_id=2026336821]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -91.99014, 7.263431, 137.60033)
+mesh = ExtResource("262_lyfwo")
+
+[node name="RedBerry_020" type="MeshInstance3D" parent="." unique_id=1054939619]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -90.98111, 8.366091, 137.60033)
+mesh = ExtResource("263_olvvd")
+
+[node name="RedBerry_021" type="MeshInstance3D" parent="." unique_id=321597739]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -91.873, 7.884039, 144.96605)
+mesh = ExtResource("264_bed7q")
+
+[node name="RedBerry_022" type="MeshInstance3D" parent="." unique_id=501998496]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -90.9078, 7.263431, 146.63815)
+mesh = ExtResource("265_41xra")
+
+[node name="RedBerry_023" type="MeshInstance3D" parent="." unique_id=664780459]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -89.7543, 7.263431, 145.35196)
+mesh = ExtResource("266_4hcm0")
+
+[node name="RedBerry_024" type="MeshInstance3D" parent="." unique_id=1393423950]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -90.05817, 7.4978113, 125.587326)
+mesh = ExtResource("267_b5gqe")
+
+[node name="RedBerry_025" type="MeshInstance3D" parent="." unique_id=1057681674]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -90.9078, 8.087714, 125.587326)
+mesh = ExtResource("268_1o8si")
+
+[node name="RedBerry_026" type="MeshInstance3D" parent="." unique_id=1676184378]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -90.98111, 8.096665, 123.943436)
+mesh = ExtResource("269_4ihsk")
+
+[node name="RedBerry_027" type="MeshInstance3D" parent="." unique_id=1114127042]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -90.9078, 7.263431, 123.34291)
+mesh = ExtResource("270_nbr1b")
+
+[node name="RedBerry_028" type="MeshInstance3D" parent="." unique_id=369514956]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -91.99014, 7.263431, 124.728165)
+mesh = ExtResource("271_rrnbo")
+
+[node name="RedBerry_029" type="MeshInstance3D" parent="." unique_id=1843020881]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -90.98111, 8.366091, 124.728165)
+mesh = ExtResource("272_fr50q")
+
+[node name="RedBerry_030" type="MeshInstance3D" parent="." unique_id=913961879]
+transform = Transform3D(-0.041822623, 0, -1.0002044, 0, 1, 0, 1.615027, 0, -0.025901226, -7.54029, 3.7825136, 50.36516)
+mesh = ExtResource("273_todk2")
+
+[node name="RedBerry_031" type="MeshInstance3D" parent="." unique_id=1008491178]
+transform = Transform3D(-0.041822623, 0, -1.0002044, 0, 1, 0, 1.615027, 0, -0.025901226, -9.236818, 3.1619062, 51.854366)
+mesh = ExtResource("274_lk3k0")
+
+[node name="RedBerry_032" type="MeshInstance3D" parent="." unique_id=1794413386]
+transform = Transform3D(-0.041822623, 0, -1.0002044, 0, 1, 0, 1.615027, 0, -0.025901226, -7.9809184, 3.1619062, 53.77148)
+mesh = ExtResource("275_gks7x")
+
+[node name="WhiteStone_001" type="MeshInstance3D" parent="." unique_id=1203637542]
+transform = Transform3D(0.32935312, 0, 0, 0, 0.32935312, 0, 0, 0, 0.7793246, 99.361465, 25.493603, 1.7002869)
+mesh = ExtResource("276_6cuu2")
+surface_material_override/0 = ExtResource("399_li0q1")
+
+[node name="WhiteStone_002" type="MeshInstance3D" parent="." unique_id=406932663]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 94.34512, 16.366217, 28.66039)
+mesh = ExtResource("277_fqtlr")
+surface_material_override/0 = ExtResource("399_li0q1")
+
+[node name="WhiteStone_003" type="MeshInstance3D" parent="." unique_id=1048354640]
+transform = Transform3D(1.4734879, 0, 0, 0, 1.4734879, 0, 0, 0, 1.4734879, 94.92043, 16.97069, 29.621208)
+mesh = ExtResource("278_78a75")
+surface_material_override/0 = ExtResource("399_li0q1")
+
+[node name="WhiteStone_004" type="MeshInstance3D" parent="." unique_id=1411634419]
+transform = Transform3D(0.78129387, 0, 0, 0, 0.78129387, 0, 0, 0, 0.78129387, 95.36503, 16.162687, 28.15449)
+mesh = ExtResource("279_yg8qe")
+surface_material_override/0 = ExtResource("399_li0q1")
+
+[node name="WhiteStone_005" type="MeshInstance3D" parent="." unique_id=851643409]
+transform = Transform3D(1.4734879, 0, 0, 0, 1.4734879, 0, 0, 0, 1.4734879, 94.92043, 12.237701, 25.7624)
+mesh = ExtResource("280_wo5ld")
+surface_material_override/0 = ExtResource("399_li0q1")
+
+[node name="WhiteStone_006" type="MeshInstance3D" parent="." unique_id=1341767915]
+transform = Transform3D(1.4734879, 0, 0, 0, 1.4734879, 0, 0, 0, 1.4734879, 95.13425, 13.123942, 26.625395)
+mesh = ExtResource("281_pjxeu")
+surface_material_override/0 = ExtResource("399_li0q1")
+
+[node name="LeafCluster_001" type="MeshInstance3D" parent="." unique_id=1809918042]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -58.57807, 4.7798047, 125.75501)
+mesh = ExtResource("282_8m07d")
+
+[node name="GreyStone_001" type="MeshInstance3D" parent="." unique_id=1485396183]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -82.43125, 7.1771364, 129.90405)
+mesh = ExtResource("283_3a78c")
+surface_material_override/0 = ExtResource("399_li0q1")
+
+[node name="LeafCluster_002" type="MeshInstance3D" parent="." unique_id=263388345]
+transform = Transform3D(-0.3949105, -0.121507004, 0.23016903, 0.22607109, 0.06130503, 0.40419224, -0.09649592, 0.64089435, 0.0049744984, -58.556587, 8.364576, 142.37457)
+mesh = ExtResource("284_7vw4q")
+
+[node name="LeafCluster_003" type="MeshInstance3D" parent="." unique_id=1024396010]
+transform = Transform3D(-0.4994142, -0.1536609, 0.2910778, 0.2858954, 0.07752794, 0.51115215, -0.12203123, 0.8104918, 0.0062908693, -58.96852, 9.670665, 142.73227)
+mesh = ExtResource("285_fgsgg")
+
+[node name="LeafCluster_004" type="MeshInstance3D" parent="." unique_id=665763679]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -58.841034, 12.123742, 139.942)
+mesh = ExtResource("286_n8ke7")
+
+[node name="LeafCluster_005" type="MeshInstance3D" parent="." unique_id=202188228]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -60.765514, 8.434223, 141.45659)
+mesh = ExtResource("287_wo3iq")
+
+[node name="LeafCluster_006" type="MeshInstance3D" parent="." unique_id=1125106877]
+transform = Transform3D(-1.038127, 0, 0, 0, 1.1206634, 0, 0, 0, 1.1206634, -57.057663, 9.319673, 140.29565)
+mesh = ExtResource("288_vy4jt")
+
+[node name="LeafCluster_007" type="MeshInstance3D" parent="." unique_id=171863279]
+transform = Transform3D(-0.06679699, 0.63942033, -0.07632585, -0.1885388, 0.06110254, 0.42301908, 0.4199586, 0.12913547, 0.1777727, -58.556587, 9.796967, 139.48935)
+mesh = ExtResource("289_h8nhq")
+
+[node name="LeafCluster_008" type="MeshInstance3D" parent="." unique_id=505107501]
+transform = Transform3D(-0.35939243, 0, 1.0513653, 0, 1.1206634, 0, 0.97393256, 0, 0.38796598, -49.863777, 10.00673, 139.67139)
+mesh = ExtResource("290_3gjeg")
+
+[node name="LeafCluster_009" type="MeshInstance3D" parent="." unique_id=1193944894]
+transform = Transform3D(0.56447345, -1.8160108e-08, -0.94051933, 0.43726617, 0.96930134, 0.30582368, -0.75357515, 0.5624424, -0.5270501, -49.863777, 10.00673, 142.76666)
+mesh = ExtResource("291_2exsk")
+
+[node name="LeafCluster_010" type="MeshInstance3D" parent="." unique_id=1650418136]
+transform = Transform3D(-0.016974274, 0.34525537, -1.0659969, 0.43726617, 0.96930134, 0.30582365, -0.9413914, 0.44400468, 0.16127282, -48.901043, 8.356521, 141.42322)
+mesh = ExtResource("292_o7gq0")
+
+[node name="LeafCluster_011" type="MeshInstance3D" parent="." unique_id=834033460]
+transform = Transform3D(-0.3593925, -1.00195116e-07, 1.0513653, -0.6292383, 0.8553685, -0.250657, 0.7433732, 0.7240382, 0.2961228, -50.218903, 10.08703, 141.52768)
+mesh = ExtResource("293_lhco4")
+
+[node name="LeafCluster_012" type="MeshInstance3D" parent="." unique_id=237347517]
+transform = Transform3D(-0.83876604, 0.5915813, 0.76888597, -0.4161664, 0.8810988, -0.8328707, 0.9605402, 0.8983299, 0.3105572, -48.94767, 9.590103, 142.3715)
+mesh = ExtResource("294_cy4cc")
+
+[node name="LeafCluster_013" type="MeshInstance3D" parent="." unique_id=616278359]
+transform = Transform3D(-0.35939243, 0, 1.0513653, 0, 1.1206634, 0, 0.97393256, 0, 0.38796598, -8.3748665, 9.47059, -51.355972)
+mesh = ExtResource("295_aq63s")
+
+[node name="LeafCluster_014" type="MeshInstance3D" parent="." unique_id=2046256416]
+transform = Transform3D(-1.0996674, 0, -1.9063525, 0, 2.2007835, 0, 1.9063525, 0, -1.0996674, 9.40505, 8.874313, -21.381683)
+mesh = ExtResource("296_mhv6v")
+
+[node name="LeafCluster_015" type="MeshInstance3D" parent="." unique_id=638954245]
+transform = Transform3D(0.8147866, 0.9521447, 0.4865935, -0.26773953, 0.77394265, -1.0660949, -1.0352143, 0.5492387, 0.65870965, 13.781208, 10.147509, -18.317299)
+mesh = ExtResource("297_kc1jo")
+
+[node name="BroadleafTree_001" type="MeshInstance3D" parent="." unique_id=780719825]
+transform = Transform3D(-1.3038436, -1.0016057e-08, 0.32744774, -0.26773947, 0.77394277, -1.0660948, -0.18851425, -1.0992007, -0.750633, -24.887648, 9.466034, 81.40095)
+mesh = ExtResource("298_4rrr7")
+
+[node name="BroadleafTree_002" type="MeshInstance3D" parent="." unique_id=1693814660]
+transform = Transform3D(-0.6182218, 0.5549066, 0.63895535, -0.19328417, 0.5928266, -0.9193034, -0.7226976, -0.63323766, -0.3007196, -70.94742, 5.2354975, -1.6325569)
+mesh = ExtResource("299_fgg8a")
+
+[node name="BroadleafTree_003" type="MeshInstance3D" parent="." unique_id=2146234700]
+transform = Transform3D(-1.3038436, -1.0016057e-08, 0.32744774, -0.26773947, 0.77394277, -1.0660948, -0.18851425, -1.0992007, -0.750633, -41.288647, 9.466034, 137.94414)
+mesh = ExtResource("300_4mhrh")
+
+[node name="LeafCluster_016" type="MeshInstance3D" parent="." unique_id=1135047215]
+transform = Transform3D(-0.27849078, 1.1173935, -0.739443, -0.28502503, 0.3721322, 1.807937, 0.9171716, 0.45493206, 0.33731878, 19.719162, 16.32807, 72.4803)
+mesh = ExtResource("301_yyn2y")
+
+[node name="LeafCluster_017" type="MeshInstance3D" parent="." unique_id=1754322083]
+transform = Transform3D(2.2007835, 0, 0, 0, 2.1462371, 0.4869436, 0, -0.4869436, 2.1462371, 15.380661, 16.44847, 75.84978)
+mesh = ExtResource("302_5w1lh")
+
+[node name="LeafCluster_018" type="MeshInstance3D" parent="." unique_id=536530585]
+transform = Transform3D(-1.3038436, -8.163678e-08, 0.32744762, -0.302814, 0.5115521, -1.2057562, -0.12460196, -1.2431991, -0.49614507, 16.16299, 15.7372675, 70.04079)
+mesh = ExtResource("303_fjtfm")
+
+[node name="BroadleafTree_004" type="MeshInstance3D" parent="." unique_id=528359646]
+transform = Transform3D(-1.7091336, 0, 0.42923245, -0.35096428, 1.0145171, -1.3974824, -0.24711251, -1.4408791, -0.9839617, 1.2769833, 11.697011, -40.710503)
+mesh = ExtResource("304_gatja")
+
+[node name="LeafCluster_019" type="MeshInstance3D" parent="." unique_id=451289737]
+transform = Transform3D(-0.3775531, -0.02880674, 0.2709415, 0.26994377, 0.034653265, 0.3780198, -0.030950826, 0.65363383, -0.008100375, -34.4572, 8.267071, 53.972298)
+mesh = ExtResource("305_8x5fn")
+
+[node name="LeafCluster_020" type="MeshInstance3D" parent="." unique_id=1521754845]
+transform = Transform3D(-0.4774635, -0.036429733, 0.34263977, 0.34137794, 0.043823425, 0.4780538, -0.039141204, 0.82660246, -0.010243957, -34.675613, 9.584101, 54.44265)
+mesh = ExtResource("306_e0urg")
+
+[node name="LeafCluster_021" type="MeshInstance3D" parent="." unique_id=1013038316]
+transform = Transform3D(0.985453, 0.10753823, 0.13159753, -0.100370415, 0.9931419, -0.05995854, -0.13714285, 0.04587783, 0.9894883, -34.653374, 12.17486, 51.776768)
+mesh = ExtResource("307_xfu26")
+
+[node name="LeafCluster_022" type="MeshInstance3D" parent="." unique_id=2084573242]
+transform = Transform3D(0.985453, 0.10753823, 0.13159753, -0.100370415, 0.9931419, -0.05995854, -0.13714285, 0.04587783, 0.9894883, -36.747307, 8.612992, 53.3701)
+mesh = ExtResource("308_bix65")
+
+[node name="LeafCluster_023" type="MeshInstance3D" parent="." unique_id=546627587]
+transform = Transform3D(-1.0230252, 0.12051418, 0.14747655, 0.10419723, 1.1129777, -0.06719335, 0.14237165, 0.051413596, 1.1088835, -33.15095, 9.189818, 51.753483)
+mesh = ExtResource("309_n40ds")
+
+[node name="LeafCluster_024" type="MeshInstance3D" parent="." unique_id=1238473945]
+transform = Transform3D(-0.03083508, 0.6536835, -0.0063303057, -0.2057214, -0.011238354, 0.41711986, 0.41605505, 0.042889547, 0.20577875, -34.68285, 9.862632, 51.183117)
+mesh = ExtResource("310_7ml47")
+
+[node name="LeafCluster_025" type="MeshInstance3D" parent="." unique_id=1828830044]
+transform = Transform3D(0.56447345, -1.8160108e-08, -0.94051933, 0.43726617, 0.96930134, 0.30582368, -0.75357515, 0.5624424, -0.5270501, -8.3748665, 9.47059, -48.260696)
+mesh = ExtResource("311_lhdpd")
+
+[node name="LeafCluster_026" type="MeshInstance3D" parent="." unique_id=1345960780]
+transform = Transform3D(-0.016974274, 0.34525537, -1.0659969, 0.43726617, 0.96930134, 0.30582365, -0.9413914, 0.44400468, 0.16127282, -7.4121323, 7.8203797, -49.60414)
+mesh = ExtResource("312_jddtq")
+
+[node name="LeafCluster_027" type="MeshInstance3D" parent="." unique_id=216174932]
+transform = Transform3D(-0.3593925, -1.00195116e-07, 1.0513653, -0.6292383, 0.8553685, -0.250657, 0.7433732, 0.7240382, 0.2961228, -8.729992, 9.55089, -49.49968)
+mesh = ExtResource("313_jjddc")
+
+[node name="LeafCluster_028" type="MeshInstance3D" parent="." unique_id=1345038683]
+transform = Transform3D(-0.83876604, 0.5915813, 0.76888597, -0.4161664, 0.8810988, -0.8328707, 0.9605402, 0.8983299, 0.3105572, -7.4587593, 9.053963, -48.655853)
+mesh = ExtResource("314_0qbuf")
+
+[node name="LeafCluster_029" type="MeshInstance3D" parent="." unique_id=1304677701]
+transform = Transform3D(-0.38879013, -0.04820876, -0.9200642, -0.16870311, 0.98547095, 0.019652724, 0.9057491, 0.16285849, -0.39127433, -34.63378, 3.9908109, 89.054535)
+mesh = ExtResource("315_p0dk2")
+
+[node name="BroadleafTree_005" type="MeshInstance3D" parent="." unique_id=742392742]
+transform = Transform3D(0.56447345, -1.8160108e-08, -0.94051933, 0.43726617, 0.96930134, 0.30582368, -0.75357515, 0.5624424, -0.5270501, 8.38604, 8.061655, -21.726538)
+mesh = ExtResource("316_d44nv")
+
+[node name="BroadleafTree_006" type="MeshInstance3D" parent="." unique_id=1152155764]
+transform = Transform3D(-1.3038436, -1.0016057e-08, 0.32744774, -0.26773947, 0.77394277, -1.0660948, -0.18851425, -1.0992007, -0.750633, 56.822014, 9.987282, 44.678684)
+mesh = ExtResource("317_8444a")
+
+[node name="LeafCluster_030" type="MeshInstance3D" parent="." unique_id=652771365]
+transform = Transform3D(0.6813505, 0.12574753, 0.8361115, -0.11821445, 1.1120155, -0.054981936, 0.77427024, 0.059124257, -0.74416476, -14.450499, 9.556358, 0.54297245)
+mesh = ExtResource("318_llrv0")
+
+[node name="LeafCluster_031" type="MeshInstance3D" parent="." unique_id=1328589163]
+transform = Transform3D(-1.3038436, -1.0016057e-08, 0.32744774, -0.26773947, 0.77394277, -1.0660948, -0.18851425, -1.0992007, -0.750633, 11.2651615, 11.220647, 33.790565)
+mesh = ExtResource("319_cy6jk")
+
+[node name="LeafCluster_032" type="MeshInstance3D" parent="." unique_id=170109802]
+transform = Transform3D(-1.3038436, -1.0016057e-08, 0.32744774, -0.26773947, 0.77394277, -1.0660948, -0.18851425, -1.0992007, -0.750633, 11.2651615, 11.220647, 33.790565)
+mesh = ExtResource("320_mdhbv")
+
+[node name="LeafCluster_033" type="MeshInstance3D" parent="." unique_id=1320367650]
+transform = Transform3D(-0.3427373, 0.6003558, -0.87095886, 0.5234677, 0.8921819, 0.37493423, -0.8283842, 0.31539005, 0.5972785, -11.74513, 9.173113, 1.99722)
+mesh = ExtResource("321_gnhho")
+
+[node name="LeafCluster_034" type="MeshInstance3D" parent="." unique_id=1228514934]
+transform = Transform3D(-0.7817652, 0.6600518, -0.32866052, 0.55056345, 0.90456563, 0.29053763, -0.40426537, -0.04448757, 1.0312403, -12.649391, 7.695617, 0.43062752)
+mesh = ExtResource("322_d871b")
+
+[node name="LeafCluster_035" type="MeshInstance3D" parent="." unique_id=716299042]
+transform = Transform3D(0.4092288, 0.72881144, 0.72771186, -0.71405, 0.7591202, -0.292333, 0.6327495, 0.38530114, -0.8005396, -12.986912, 9.4085455, 1.732277)
+mesh = ExtResource("323_8htt5")
+
+[node name="LeafCluster_036" type="MeshInstance3D" parent="." unique_id=1036906426]
+transform = Transform3D(0.39633137, 1.1636962, 0.5414608, -0.5263444, 0.7591635, -0.86997485, 1.1684364, -0.052743874, -0.5755592, -11.704183, 8.802576, 0.9823286)
+mesh = ExtResource("324_iss5n")
+
+[node name="BroadleafTree_007" type="MeshInstance3D" parent="." unique_id=983276734]
+transform = Transform3D(-0.8238186, -0.20022042, 0.05851579, -0.18191098, 0.57291967, -0.600717, 0.10208191, -0.5948649, -0.59825116, -2.7785082, 6.235856, -9.377328)
+mesh = ExtResource("325_ubak4")
+
+[node name="LeafCluster_037" type="MeshInstance3D" parent="." unique_id=815694173]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -49.71254, 4.352813, 48.81601)
+mesh = ExtResource("326_7a0ro")
+
+[node name="LeafCluster_038" type="MeshInstance3D" parent="." unique_id=208989708]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -58.57807, 4.7798047, 125.75501)
+mesh = ExtResource("327_ov4x7")
+
+[node name="LeafCluster_039" type="MeshInstance3D" parent="." unique_id=1427286657]
+transform = Transform3D(0.19624805, 0.7286242, 0.6561963, -0.54668784, 0.63685185, -0.5436471, -0.81401426, -0.2520448, 0.5233109, -58.169033, 5.6723185, 125.88368)
+mesh = ExtResource("328_phnox")
+
+[node name="LeafCluster_040" type="MeshInstance3D" parent="." unique_id=72240554]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -49.71254, 4.7798047, 125.75501)
+mesh = ExtResource("329_fhjqj")
+
+[node name="LeafCluster_041" type="MeshInstance3D" parent="." unique_id=1714760941]
+transform = Transform3D(0.19624805, 0.7286242, 0.6561963, -0.54668784, 0.63685185, -0.5436471, -0.81401426, -0.2520448, 0.5233109, -49.303505, 5.6723185, 125.88368)
+mesh = ExtResource("330_c4kte")
+
+[node name="LeafCluster_042" type="MeshInstance3D" parent="." unique_id=890155537]
+transform = Transform3D(0.19624805, 0.7286242, 0.6561963, -0.54668784, 0.63685185, -0.5436471, -0.81401426, -0.2520448, 0.5233109, -49.303505, 5.2453265, 48.94468)
+mesh = ExtResource("331_h0slq")
+
+[node name="LeafCluster_043" type="MeshInstance3D" parent="." unique_id=1332234586]
+transform = Transform3D(2.269384, 0, 0, 0, 1.5139154, 0, 0, 0, 1.5139154, -46.779842, 4.3440666, 90.08909)
+mesh = ExtResource("332_hqqfy")
+
+[node name="LeafCluster_044" type="MeshInstance3D" parent="." unique_id=1826007648]
+transform = Transform3D(0.30415392, 1.4220908, 1.2315962, -0.84728104, 1.2429743, -1.0203558, -1.2615954, -0.49192795, 0.98218733, -45.85158, 5.695257, 90.28388)
+mesh = ExtResource("333_qbxrp")
+
+[node name="LeafCluster_045" type="MeshInstance3D" parent="." unique_id=1542707406]
+transform = Transform3D(-0.3949105, -0.121507004, 0.23016903, 0.22607109, 0.06130503, 0.40419224, -0.09649592, 0.64089435, 0.0049744984, -57.513046, 7.6456523, 94.369415)
+mesh = ExtResource("334_ob30s")
+
+[node name="LeafCluster_046" type="MeshInstance3D" parent="." unique_id=1455072975]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -59.721973, 7.715299, 93.45143)
+mesh = ExtResource("335_lgors")
+
+[node name="LeafCluster_047" type="MeshInstance3D" parent="." unique_id=354467254]
+transform = Transform3D(-1.038127, 0, 0, 0, 1.1206634, 0, 0, 0, 1.1206634, -56.014122, 8.600748, 92.2905)
+mesh = ExtResource("336_327g2")
+
+[node name="LeafCluster_048" type="MeshInstance3D" parent="." unique_id=705553343]
+transform = Transform3D(-0.06679699, 0.63942033, -0.07632585, -0.1885388, 0.06110254, 0.42301908, 0.4199586, 0.12913547, 0.1777727, -57.513046, 9.078042, 91.48419)
+mesh = ExtResource("337_4imuf")
+
+[node name="BroadleafTree_008" type="MeshInstance3D" parent="." unique_id=1213995666]
+transform = Transform3D(-0.41525307, -0.16686338, -0.17292854, -0.18853879, 0.061102465, 0.4230191, -0.09160773, 0.63062745, -0.08674369, -7.195915, 5.7422676, -19.396149)
+mesh = ExtResource("338_27om0")
+
+[node name="LeafCluster_049" type="MeshInstance3D" parent="." unique_id=891955162]
+transform = Transform3D(-0.35939243, 0, 1.0513653, 0, 1.1206634, 0, 0.97393256, 0, 0.38796598, -80.22879, 8.995581, 91.37402)
+mesh = ExtResource("339_u4i1n")
+
+[node name="LeafCluster_050" type="MeshInstance3D" parent="." unique_id=164144154]
+transform = Transform3D(0.56447345, -1.8160108e-08, -0.94051933, 0.43726617, 0.96930134, 0.30582368, -0.75357515, 0.5624424, -0.5270501, -80.22879, 8.995581, 94.4693)
+mesh = ExtResource("340_4iuyk")
+
+[node name="LeafCluster_051" type="MeshInstance3D" parent="." unique_id=730314312]
+transform = Transform3D(-0.016974274, 0.34525537, -1.0659969, 0.43726617, 0.96930134, 0.30582365, -0.9413914, 0.44400468, 0.16127282, -79.26605, 7.345371, 93.125854)
+mesh = ExtResource("341_83ysk")
+
+[node name="LeafCluster_052" type="MeshInstance3D" parent="." unique_id=850959150]
+transform = Transform3D(-0.3593925, -1.00195116e-07, 1.0513653, -0.6292383, 0.8553685, -0.250657, 0.7433732, 0.7240382, 0.2961228, -80.58391, 9.075881, 93.230316)
+mesh = ExtResource("342_fly8v")
+
+[node name="LeafCluster_053" type="MeshInstance3D" parent="." unique_id=2005266781]
+transform = Transform3D(-0.83876604, 0.5915813, 0.76888597, -0.4161664, 0.8810988, -0.8328707, 0.9605402, 0.8983299, 0.3105572, -79.31268, 8.578954, 94.07414)
+mesh = ExtResource("343_e5j83")
+
+[node name="LeafCluster_054" type="MeshInstance3D" parent="." unique_id=996151323]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 40.545822, 4.098211, -7.68651)
+mesh = ExtResource("344_nn3ek")
+
+[node name="LeafCluster_055" type="MeshInstance3D" parent="." unique_id=177118582]
+transform = Transform3D(0.19624805, 0.7286242, 0.6561963, -0.54668784, 0.63685185, -0.5436471, -0.81401426, -0.2520448, 0.5233109, 40.954857, 4.9907246, -7.5578403)
+mesh = ExtResource("345_nk8kj")
+
+[node name="BrownMound_001" type="MeshInstance3D" parent="." unique_id=1386652707]
+transform = Transform3D(-0.9844313, 8.017881e-09, 0.24723051, -0.20214939, 0.5843442, -0.8049257, -0.14233252, -0.82992154, -0.56674474, 1.5732231, 4.983477, 13.278149)
+mesh = ExtResource("346_a03hl")
+
+[node name="BrownMound_002" type="MeshInstance3D" parent="." unique_id=295211494]
+transform = Transform3D(-0.3033966, 1.2214973, 0.9629538, -0.31561857, 0.9123442, -1.2567412, -1.523063, -0.4323859, 0.06860773, -37.992626, 11.974768, 42.47318)
+mesh = ExtResource("347_g8ii6")
+
+[node name="LeafCluster_056" type="MeshInstance3D" parent="." unique_id=556690198]
+transform = Transform3D(-0.3949105, -0.121507004, 0.23016903, 0.22607109, 0.06130503, 0.40419224, -0.09649592, 0.64089435, 0.0049744984, -58.556587, 6.941814, 49.487663)
+mesh = ExtResource("348_wopxr")
+
+[node name="LeafCluster_057" type="MeshInstance3D" parent="." unique_id=656266985]
+transform = Transform3D(-0.4994142, -0.1536609, 0.2910778, 0.2858954, 0.07752794, 0.51115215, -0.12203123, 0.8104918, 0.0062908693, -58.96852, 8.247902, 49.84536)
+mesh = ExtResource("349_6xe7l")
+
+[node name="LeafCluster_058" type="MeshInstance3D" parent="." unique_id=1998062944]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -60.765514, 7.011461, 48.56968)
+mesh = ExtResource("350_2c6qb")
+
+[node name="LeafCluster_059" type="MeshInstance3D" parent="." unique_id=1820956015]
+transform = Transform3D(-1.038127, 0, 0, 0, 1.1206634, 0, 0, 0, 1.1206634, -57.057663, 7.89691, 47.408745)
+mesh = ExtResource("351_hbjvd")
+
+[node name="BroadleafTree_009" type="MeshInstance3D" parent="." unique_id=1828444889]
+transform = Transform3D(-0.06679699, 0.63942033, -0.07632585, -0.1885388, 0.06110254, 0.42301908, 0.4199586, 0.12913547, 0.1777727, -7.195915, 10.019757, 58.77339)
+mesh = ExtResource("352_aqcby")
+
+[node name="LeafCluster_060" type="MeshInstance3D" parent="." unique_id=964047378]
+transform = Transform3D(-0.06679699, 0.63942033, -0.07632585, -0.1885388, 0.06110254, 0.42301908, 0.4199586, 0.12913547, 0.1777727, -58.556587, 8.374204, 46.60244)
+mesh = ExtResource("353_sc041")
+
+[node name="LeafCluster_061" type="MeshInstance3D" parent="." unique_id=280784894]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -54.819138, 4.136439, 85.05931)
+mesh = ExtResource("354_3atrf")
+
+[node name="LeafCluster_062" type="MeshInstance3D" parent="." unique_id=629527923]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -54.819138, 4.136439, 85.05931)
+mesh = ExtResource("355_1uufa")
+
+[node name="LeafCluster_063" type="MeshInstance3D" parent="." unique_id=100538581]
+transform = Transform3D(0.19624805, 0.7286242, 0.6561963, -0.54668784, 0.63685185, -0.5436471, -0.81401426, -0.2520448, 0.5233109, -54.4101, 5.0289526, 85.18798)
+mesh = ExtResource("356_yqmlh")
+
+[node name="LeafCluster_064" type="MeshInstance3D" parent="." unique_id=637288414]
+transform = Transform3D(-0.5435021, -0.111006945, -0.83203536, -0.04829186, 0.99371046, -0.10103181, 0.8380175, -0.014730465, -0.5454445, -72.99183, 4.129782, 61.03435)
+mesh = ExtResource("357_a0y5a")
+
+[node name="LeafCluster_065" type="MeshInstance3D" parent="." unique_id=1890372770]
+transform = Transform3D(-0.5435021, -0.111006945, -0.83203536, -0.04829186, 0.99371046, -0.10103181, 0.8380175, -0.014730465, -0.5454445, -72.99183, 4.129782, 61.03435)
+mesh = ExtResource("358_ho1n6")
+
+[node name="LeafCluster_066" type="MeshInstance3D" parent="." unique_id=45884820]
+transform = Transform3D(0.6313136, -0.2569935, -0.7317086, -0.47048506, 0.6231245, -0.62478775, 0.6165119, 0.73869497, 0.27247536, -73.42028, 4.9839296, 61.2938)
+mesh = ExtResource("359_emuvb")
+
+[node name="LeafCluster_067" type="MeshInstance3D" parent="." unique_id=1531214828]
+transform = Transform3D(-0.5435021, -0.111006945, -0.83203536, -0.04829186, 0.99371046, -0.10103181, 0.8380175, -0.014730465, -0.5454445, 5.739103, 6.3592715, 24.421185)
+mesh = ExtResource("360_kd8l7")
+
+[node name="LeafCluster_068" type="MeshInstance3D" parent="." unique_id=2119390689]
+transform = Transform3D(-0.5435021, -0.111006945, -0.83203536, -0.04829186, 0.99371046, -0.10103181, 0.8380175, -0.014730465, -0.5454445, 5.739103, 6.3592715, 24.421185)
+mesh = ExtResource("361_wdphl")
+
+[node name="LeafCluster_069" type="MeshInstance3D" parent="." unique_id=1213223681]
+transform = Transform3D(0.6313136, -0.2569935, -0.7317086, -0.47048506, 0.6231245, -0.62478775, 0.6165119, 0.73869497, 0.27247536, 5.3106513, 7.213419, 24.680634)
+mesh = ExtResource("362_60guq")
+
+[node name="BroadleafTree_010" type="MeshInstance3D" parent="." unique_id=58117701]
+transform = Transform3D(-1.2499896, 0.08519143, 0.20312122, -0.29210848, 0.40503198, -0.6521583, -0.24028715, -0.9355543, -0.26384443, 48.68572, 6.93287, 1.5072153)
+mesh = ExtResource("363_3q6qa")
+
+[node name="BroadleafTree_011" type="MeshInstance3D" parent="." unique_id=484582020]
+transform = Transform3D(0.519596, 1.4240488, 1.7124354, -0.32265827, 1.788, -1.3889846, -2.2036877, 0.0739747, 0.6071377, 58.352272, 15.338334, 28.50935)
+mesh = ExtResource("364_vpmhw")
+
+[node name="BroadleafTree_012" type="MeshInstance3D" parent="." unique_id=1638132896]
+transform = Transform3D(0.038028408, 0.60509205, -0.17428558, -0.3332125, 0.20692629, 0.2894142, 0.3223309, 0.14252353, 0.31974664, 55.30047, 10.019757, 30.438835)
+mesh = ExtResource("365_ndki7")
+
+[node name="BroadleafTree_013" type="MeshInstance3D" parent="." unique_id=1482140056]
+transform = Transform3D(-0.39703676, 0.16227241, -0.2132202, -0.16291867, 0.24804102, 0.3985221, 0.1794248, 0.584304, -0.109960034, 40.263428, 10.079936, 51.82959)
+mesh = ExtResource("366_gp6g6")
+
+[node name="BroadleafTree_014" type="MeshInstance3D" parent="." unique_id=79134028]
+transform = Transform3D(-0.62829757, -1.0312105, -0.5908273, -0.26773944, 0.77394277, -1.0660948, 1.1579239, -0.3805881, -0.5670933, 27.75729, 11.9300995, 61.713547)
+mesh = ExtResource("367_w0i2f")
+
+[node name="LeafCluster_070" type="MeshInstance3D" parent="." unique_id=826102910]
+transform = Transform3D(2.0513258, 0, 0, 0, 2.0513258, 0, 0, 0, 2.0513258, -20.417757, 11.567063, 135.84332)
+mesh = ExtResource("368_lemll")
+
+[node name="LeafCluster_071" type="MeshInstance3D" parent="." unique_id=1126433803]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19.536026, 13.155821, 133.42274)
+mesh = ExtResource("369_j5tlo")
+
+[node name="BroadleafTree_015" type="MeshInstance3D" parent="." unique_id=332715284]
+transform = Transform3D(1.3747098, 1.2790762, 0.58331347, -0.39160046, 1.1319821, -1.5592892, -1.350163, 0.97401124, 1.0461738, -62.52697, 13.522501, 22.96142)
+mesh = ExtResource("370_nke0b")
+
+[node name="LeafCluster_072" type="MeshInstance3D" parent="." unique_id=1754786731]
+transform = Transform3D(-1.817697, 0, -2.3870084, 0, 3.0003052, 0, 2.3870084, 0, -1.817697, -66.67797, 16.5955, 15.611994)
+mesh = ExtResource("371_gu5u6")
+
+[node name="LeafCluster_073" type="MeshInstance3D" parent="." unique_id=200399373]
+transform = Transform3D(-0.8861084, 0, -1.1636418, 0, 1.4626176, 0, 1.1636418, 0, -0.8861084, -64.642586, 18.919247, 18.782902)
+mesh = ExtResource("372_wjdvb")
+
+[node name="LeafCluster_074" type="MeshInstance3D" parent="." unique_id=1059451518]
+transform = Transform3D(-0.8076817, 0, 2.362789, 0, 2.5185263, 0, 2.1887705, 0, 0.8718965, -37.80134, 16.29795, -7.3895063)
+mesh = ExtResource("373_f0u1d")
+
+[node name="LeafCluster_075" type="MeshInstance3D" parent="." unique_id=2014578880]
+transform = Transform3D(1.2685714, -3.0962564e-08, -2.1136792, 0.9826914, 2.1783624, 0.6872938, -1.6935496, 1.2640067, -1.1844678, -37.80134, 16.29795, -0.43332863)
+mesh = ExtResource("374_7dei7")
+
+[node name="LeafCluster_076" type="MeshInstance3D" parent="." unique_id=1780043998]
+transform = Transform3D(-0.038147185, 0.7759108, -2.3956716, 0.98269135, 2.1783624, 0.6872938, -2.1156387, 0.9978353, 0.36243704, -35.637733, 12.589348, -3.4525235)
+mesh = ExtResource("375_uxgba")
+
+[node name="LeafCluster_077" type="MeshInstance3D" parent="." unique_id=1215559722]
+transform = Transform3D(-0.8076818, -1.7610041e-07, 2.362789, -1.4141207, 1.922315, -0.5633148, 1.6706221, 1.6271693, 0.6654925, -38.59943, 16.478415, -3.2177613)
+mesh = ExtResource("376_0hrh6")
+
+[node name="LeafCluster_078" type="MeshInstance3D" parent="." unique_id=1533149978]
+transform = Transform3D(-1.8850034, 1.3294919, 1.7279581, -0.9352728, 1.9801399, -1.8717543, 2.1586728, 2.0188644, 0.6979315, -35.742523, 15.361644, -1.3213856)
+mesh = ExtResource("377_7gkvu")
+
+[node name="LeafCluster_079" type="MeshInstance3D" parent="." unique_id=807062964]
+transform = Transform3D(1.2047436, 0, 0, 0, 1.2047436, 0, 0, 0, 1.5537083, -90.948074, 7.1771364, 133.62827)
+mesh = ExtResource("378_f7fls")
+
+[node name="LeafCluster_080" type="MeshInstance3D" parent="." unique_id=2055489587]
+transform = Transform3D(-1.1280144, 0, 0.5456198, 0, 1.2047436, 0, -0.4230729, 0, -1.454754, -8.3211155, 2.8637033, 49.153202)
+mesh = ExtResource("379_swm5m")
+
+[node name="LeafCluster_081" type="MeshInstance3D" parent="." unique_id=1369988468]
+transform = Transform3D(1.2047436, 0, 0, 0, 1.2047436, 0, 0, 0, 1.5537083, -90.948074, 7.1771364, 137.736)
+mesh = ExtResource("380_sbuyb")
+
+[node name="LeafCluster_082" type="MeshInstance3D" parent="." unique_id=2647435]
+transform = Transform3D(1.2047436, 0, 0, 0, 1.2047436, 0, 0, 0, 1.5537083, -90.948074, 7.177356, 145.1757)
+mesh = ExtResource("381_6juf3")
+
+[node name="RedBush_002" type="MeshInstance3D" parent="." unique_id=814551874]
+transform = Transform3D(0.03278272, 0, -1.5531329, 0, 1.2047436, 0, 1.2042974, 0, 0.042278524, -6.4171925, 3.5089295, 54.34898)
+mesh = ExtResource("382_thw0v")
+
+[node name="RedBush_003" type="MeshInstance3D" parent="." unique_id=392070778]
+transform = Transform3D(1.2047436, 0, 0, 0, 1.2047436, 0, 0, 0, 1.5537083, -86.44065, 7.1771364, 133.62827)
+mesh = ExtResource("383_rhrmo")
+
+[node name="LeafCluster_083" type="MeshInstance3D" parent="." unique_id=1879352389]
+transform = Transform3D(-0.050385535, 0, -1.5540259, 0, 1.2047436, 0, 1.9456933, 0, -0.040242944, -7.7738185, 3.0758314, 51.850483)
+mesh = ExtResource("384_g0o32")
+
+[node name="BroadleafTree_016" type="MeshInstance3D" parent="." unique_id=566720726]
+transform = Transform3D(-0.06679699, 0.63942033, -0.07632585, -0.1885388, 0.06110254, 0.42301908, 0.4199586, 0.12913547, 0.1777727, -42.97159, 5.6015987, 20.79055)
+mesh = ExtResource("385_6b35e")
+
+[node name="LeafCluster_084" type="MeshInstance3D" parent="." unique_id=632652595]
+transform = Transform3D(-0.050385535, 0, -1.5540259, 0, 1.2047436, 0, 1.9456933, 0, -0.040242944, 2.3089375, -0.84427345, 16.300701)
+mesh = ExtResource("386_rebyi")
+
+[node name="LeafCluster_085" type="MeshInstance3D" parent="." unique_id=158364221]
+transform = Transform3D(-0.050385535, 0, -1.5540259, 0, 1.2047436, 0, 1.9456933, 0, -0.040242944, 0.7327225, -0.6089934, 16.300701)
+mesh = ExtResource("387_dnwhu")
+
+[node name="LeafCluster_086" type="MeshInstance3D" parent="." unique_id=968174931]
+transform = Transform3D(-0.050385535, 0, -1.5540259, 0, 1.2047436, 0, 1.9456933, 0, -0.040242944, 0.7327225, -0.6089934, 13.600381)
+mesh = ExtResource("388_0o2e4")
+
+[node name="LeafCluster_087" type="MeshInstance3D" parent="." unique_id=1407779022]
+transform = Transform3D(-0.050424255, 0, -2.820011, 0, 1.2047436, 0, 1.9471886, 0, -0.0730268, 4.125103, 0.1522618, 13.713646)
+mesh = ExtResource("389_0oj2v")
+
+[node name="LeafCluster_088" type="MeshInstance3D" parent="." unique_id=5967747]
+transform = Transform3D(-0.050424255, 0, -2.820011, 0, 1.2047436, 0, 1.9471886, 0, -0.0730268, 4.125103, -0.18543345, 16.629925)
+mesh = ExtResource("390_megl4")
+
+[node name="LeafCluster_089" type="MeshInstance3D" parent="." unique_id=311705214]
+transform = Transform3D(-0.050385535, 0, -1.5540259, 0, 1.2047436, 0, 1.9456933, 0, -0.040242944, 3.8318512, 0.5173621, 13.600381)
+mesh = ExtResource("391_sh2fx")
+
+[node name="LeafCluster_090" type="MeshInstance3D" parent="." unique_id=397399144]
+transform = Transform3D(-0.76850474, 0.62280655, -0.1466714, 0.55399334, 0.76236737, 0.33449563, 0.32014358, 0.1758065, -0.9309137, 5.0942593, 6.139862, 16.003613)
+mesh = ExtResource("392_jc1oi")
+
+[node name="BroadleafTree_017" type="MeshInstance3D" parent="." unique_id=535869596]
+transform = Transform3D(2.4867117, 1.2531823, 0.28524706, -0.557495, 1.6115261, -2.2198534, -1.1580288, 1.9152243, 1.6812053, -83.52556, 18.531101, 57.409218)
+mesh = ExtResource("393_ohlh7")
+
+[node name="WhiteStone_007" type="MeshInstance3D" parent="." unique_id=784640223]
+transform = Transform3D(1.6497049, 0, 2.5548618, 0, 3.0411913, 0, -2.5548618, 0, 1.6497049, 2.5115209, 5.691086, 66.449585)
+mesh = ExtResource("394_p7wpr")
+surface_material_override/0 = ExtResource("399_li0q1")
+
+[node name="WhiteStone_008" type="MeshInstance3D" parent="." unique_id=882666716]
+transform = Transform3D(2.43082, 0, 3.764558, 0, 4.4811587, 0, -3.764558, 0, 2.43082, 5.9153633, 7.529404, 66.56481)
+mesh = ExtResource("395_dl5li")
+surface_material_override/0 = ExtResource("399_li0q1")
+
+[node name="WhiteStone_009" type="MeshInstance3D" parent="." unique_id=186453230]
+transform = Transform3D(1.2889042, 0, 1.9960978, 0, 2.376064, 0, -1.9960978, 0, 1.2889042, 4.048819, 6.066197, 63.226902)
+mesh = ExtResource("396_gmx7t")
+surface_material_override/0 = ExtResource("399_li0q1")
+
+[node name="WhiteStone_010" type="MeshInstance3D" parent="." unique_id=1691544585]
+transform = Transform3D(1.2889042, 0, 1.9960978, 0, 2.376064, 0, -1.9960978, 0, 1.2889042, 1.1982243, 2.3677638, 24.722479)
+mesh = ExtResource("397_easm4")
+surface_material_override/0 = ExtResource("399_li0q1")
+
+[node name="WhiteStone_011" type="MeshInstance3D" parent="." unique_id=508257522]
+transform = Transform3D(1.2889042, 0, 1.9960978, 0, 2.376064, 0, -1.9960978, 0, 1.2889042, 4.316129, 2.3677638, 21.240677)
+mesh = ExtResource("398_8jywr")
+surface_material_override/0 = ExtResource("399_li0q1")
+
+[node name="WhiteStone_012" type="MeshInstance3D" parent="." unique_id=1333080520]
+transform = Transform3D(1.2889042, 0, 1.9960978, 0, 2.376064, 0, -1.9960978, 0, 1.2889042, 4.090394, 3.249208, 25.40202)
+mesh = ExtResource("399_chaxl")
+surface_material_override/0 = ExtResource("399_li0q1")
+
+[node name="LeafCluster_091" type="MeshInstance3D" parent="." unique_id=697044849]
+transform = Transform3D(-0.3949105, -0.121507004, 0.23016903, 0.22607109, 0.06130503, 0.40419224, -0.09649592, 0.64089435, 0.0049744984, -37.0459, 6.4432063, 12.353088)
+mesh = ExtResource("400_mxphp")
+
+[node name="LeafCluster_092" type="MeshInstance3D" parent="." unique_id=1664963225]
+transform = Transform3D(-0.4994142, -0.1536609, 0.2910778, 0.2858954, 0.07752794, 0.51115215, -0.12203123, 0.8104918, 0.0062908693, -37.457832, 7.7492948, 12.710785)
+mesh = ExtResource("401_81okq")
+
+[node name="LeafCluster_093" type="MeshInstance3D" parent="." unique_id=352546385]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -37.330345, 10.202372, 9.920517)
+mesh = ExtResource("402_bybej")
+
+[node name="LeafCluster_094" type="MeshInstance3D" parent="." unique_id=1519771832]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -39.25482, 6.512853, 11.435104)
+mesh = ExtResource("403_bjxf4")
+
+[node name="LeafCluster_095" type="MeshInstance3D" parent="." unique_id=1746197302]
+transform = Transform3D(-1.038127, 0, 0, 0, 1.1206634, 0, 0, 0, 1.1206634, -35.546974, 7.3983026, 10.27417)
+mesh = ExtResource("404_t6ie3")
+
+[node name="LeafCluster_096" type="MeshInstance3D" parent="." unique_id=887347668]
+transform = Transform3D(-0.06679699, 0.63942033, -0.07632585, -0.1885388, 0.06110254, 0.42301908, 0.4199586, 0.12913547, 0.1777727, -37.0459, 7.8755965, 9.467865)
+mesh = ExtResource("405_4gygq")
+
+[node name="WhiteStone_013" type="MeshInstance3D" parent="." unique_id=477110588]
+transform = Transform3D(2.43082, 0, 3.764558, 0, 4.4811587, 0, -3.764558, 0, 2.43082, -25.936037, 1.9436531, 33.929813)
+mesh = ExtResource("406_tfitl")
+surface_material_override/0 = ExtResource("399_li0q1")
+
+[node name="WhiteStone_014" type="MeshInstance3D" parent="." unique_id=646138317]
+transform = Transform3D(2.43082, 0, 3.764558, 0, 4.4811587, 0, -3.764558, 0, 2.43082, -89.59393, 8.261317, 119.93981)
+mesh = ExtResource("407_6hn21")
+surface_material_override/0 = ExtResource("399_li0q1")
+
+[node name="WhiteStone_015" type="MeshInstance3D" parent="." unique_id=874224350]
+transform = Transform3D(-0.3851017, -3.013609, 3.2940319, 2.6881151, 2.4832814, 2.586143, -3.56462, 2.1982403, 1.5943673, -89.59393, 2.1864114, 109.04892)
+mesh = ExtResource("408_uoyeu")
+surface_material_override/0 = ExtResource("399_li0q1")
+
+[node name="WhiteStone_016" type="MeshInstance3D" parent="." unique_id=1173662174]
+transform = Transform3D(4.2133036, 0, 6.525052, 0, 7.7671256, 0, -6.525052, 0, 4.2133036, -65.34141, 8.813621, 125.91265)
+mesh = ExtResource("409_xdhfd")
+surface_material_override/0 = ExtResource("399_li0q1")
+
+[node name="BroadleafTree_018" type="MeshInstance3D" parent="." unique_id=861120574]
+transform = Transform3D(1.3747098, 1.2790762, 0.58331347, -0.39160046, 1.1319821, -1.5592892, -1.350163, 0.97401124, 1.0461738, -137.80829, 21.022728, -109.061165)
+mesh = ExtResource("410_akslk")
+
+[node name="BroadleafTree_019" type="MeshInstance3D" parent="." unique_id=28400527]
+transform = Transform3D(-0.38430092, 0.9946892, 0.8186185, -0.2677395, 0.77394265, -1.0660949, -1.2601026, -0.4677992, -0.023141058, -25.320915, 7.5540595, -33.814457)
+mesh = ExtResource("411_brrec")
+
+[node name="BroadleafTree_020" type="MeshInstance3D" parent="." unique_id=1414553591]
+transform = Transform3D(-1.2499896, 0.08519143, 0.20312122, -0.29210848, 0.40503198, -0.6521583, -0.24028715, -0.9355543, -0.26384443, 86.541046, 10.285761, 4.4147468)
+mesh = ExtResource("412_g6nd6")
+
+[node name="BroadleafTree_021" type="MeshInstance3D" parent="." unique_id=1881340743]
+transform = Transform3D(-1.2264618, 0.25074875, 0.49004778, -0.26773947, 0.7739428, -1.0660948, -0.48097545, -1.0702183, -0.6561441, 127.52163, 22.926762, -43.351818)
+mesh = ExtResource("413_n8jmt")
+
+[node name="BrownMound_003" type="MeshInstance3D" parent="." unique_id=83345326]
+transform = Transform3D(-0.3033966, 1.2214973, 0.9629538, -0.31561857, 0.9123442, -1.2567412, -1.523063, -0.4323859, 0.06860773, 20.299116, 17.902824, 130.05183)
+mesh = ExtResource("414_5vnab")
+
+[node name="LeafCluster_097" type="MeshInstance3D" parent="." unique_id=924678953]
+transform = Transform3D(-2.2713635, 0, -0.57526016, 0, 2.5185263, 0, -0.5328925, 0, 2.4519482, -53.09559, 16.29795, 12.451694)
+mesh = ExtResource("415_ft7lp")
+
+[node name="LeafCluster_098" type="MeshInstance3D" parent="." unique_id=498263310]
+transform = Transform3D(1.8364636, -1.254447, 0.91604716, 0.9826913, 2.1783624, 0.6872938, 1.0510871, 0.15516181, -2.2430918, -59.999157, 16.29795, 13.3055935)
+mesh = ExtResource("416_x2dgo")
+
+[node name="LeafCluster_099" type="MeshInstance3D" parent="." unique_id=1870183491]
+transform = Transform3D(-1.757134, -1.614863, -0.37041688, -1.4141207, 1.922315, -0.5633147, -0.5964973, 0.19974183, 2.4266112, -57.33375, 16.478415, 12.171737)
+mesh = ExtResource("417_rmy1k")
+
+[node name="LeafCluster_100" type="MeshInstance3D" parent="." unique_id=543539287]
+transform = Transform3D(-2.3737395, -1.8403949, -0.4805387, -0.93527293, 1.9801397, -1.8717542, -1.6057609, 1.5672615, 1.8005637, -58.865086, 15.361644, 15.239825)
+mesh = ExtResource("418_ec4vk")
+
+[node name="BroadleafTree_022" type="MeshInstance3D" parent="." unique_id=230019024]
+transform = Transform3D(-0.06679699, 0.63942033, -0.07632585, -0.1885388, 0.06110254, 0.42301908, 0.4199586, 0.12913547, 0.1777727, 21.524086, 5.601598, -40.413025)
+mesh = ExtResource("419_4cg7p")
+
+[node name="BroadleafTree_023" type="MeshInstance3D" parent="." unique_id=750946383]
+transform = Transform3D(-2.1266744, -4.920423e-10, 0.5340936, -0.43670467, 1.262363, -1.7388865, -0.30748197, -1.792885, -1.2243428, -64.34731, 14.124285, -28.339499)
+mesh = ExtResource("420_4jctb")
+
+[node name="BroadleafTree_024" type="MeshInstance3D" parent="." unique_id=1801240530]
+transform = Transform3D(2.4867117, 1.2531823, 0.28524706, -0.557495, 1.6115261, -2.2198534, -1.1580288, 1.9152243, 1.6812053, 26.195944, 17.747875, -26.597214)
+mesh = ExtResource("421_twedr")
+
+[node name="BroadleafTree_025" type="MeshInstance3D" parent="." unique_id=622389721]
+transform = Transform3D(-0.26498666, 1.4632934, 1.1288418, -0.3718371, 1.0748525, -1.4805939, -1.8103178, -0.43496412, 0.13887714, -70.167496, 10.727589, 34.465477)
+mesh = ExtResource("422_gn3gh")
+
+[node name="BroadleafTree_026" type="MeshInstance3D" parent="." unique_id=18141422]
+transform = Transform3D(-0.9050653, -0.37063056, -0.031395633, -0.1932842, 0.5928265, -0.9193036, 0.29214188, -0.75600564, -0.70548594, -43.19413, 5.2354984, -42.46648)
+mesh = ExtResource("423_75w6w")
+
+[node name="BroadleafTree_027" type="MeshInstance3D" parent="." unique_id=2021437273]
+transform = Transform3D(-0.9050653, -0.37063056, -0.031395633, -0.1932842, 0.5928265, -0.9193036, 0.29214188, -0.75600564, -0.70548594, 28.870323, 5.2354946, -42.855965)
+mesh = ExtResource("424_2jgjm")
+
+[node name="BroadleafTree_028" type="MeshInstance3D" parent="." unique_id=1044167505]
+transform = Transform3D(-0.6182218, 0.5549066, 0.63895535, -0.19328417, 0.5928266, -0.9193034, -0.7226976, -0.63323766, -0.3007196, -100.195114, 6.843912, -10.379871)
+mesh = ExtResource("425_0p0fp")
+
+[node name="LeafCluster_101" type="MeshInstance3D" parent="." unique_id=1698744208]
+transform = Transform3D(1.9115901, 0, -1.4438312, 0, 2.5185263, 0, -1.3374938, 0, -2.0635712, -8.737088, 16.297955, 94.231514)
+mesh = ExtResource("426_m56y0")
+
+[node name="LeafCluster_102" type="MeshInstance3D" parent="." unique_id=1248426276]
+transform = Transform3D(-2.0078197, 0.720766, 1.0609548, 0.98269147, 2.1783624, 0.68729377, 0.667865, -1.0383685, 2.178297, -4.7705107, 16.297955, 88.51708)
+mesh = ExtResource("427_b465a")
+
+[node name="LeafCluster_103" type="MeshInstance3D" parent="." unique_id=1214986373]
+transform = Transform3D(-1.1750495, -0.06841336, 2.1746895, 0.9826914, 2.1783624, 0.6872938, 1.7597274, -1.2621541, 1.0683304, -8.2695055, 12.589352, 89.76358)
+mesh = ExtResource("428_t8fic")
+
+[node name="LeafCluster_104" type="MeshInstance3D" parent="." unique_id=1864010614]
+transform = Transform3D(2.7794368, 0.059039146, -1.021523, -0.93527293, 1.9801395, -1.8717542, -0.69845515, -2.4165838, -1.558665, -6.9681997, 15.361648, 88.07263)
+mesh = ExtResource("429_6sq7c")

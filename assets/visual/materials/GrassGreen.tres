@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://scn8bwdte7cu"]
+
+[resource]
+resource_name = "GrassGreen"
+cull_mode = 2
+vertex_color_use_as_albedo = true
+albedo_color = Color(0.3450981, 0.47450987, 0.109803945, 1)
+roughness = 0.5

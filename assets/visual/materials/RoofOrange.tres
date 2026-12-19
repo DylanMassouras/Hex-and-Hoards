@@ -1,0 +1,7 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://xvkajphut57k"]
+
+[resource]
+resource_name = "RoofOrange"
+cull_mode = 2
+vertex_color_use_as_albedo = true
+albedo_color = Color(0.73999363, 0.56163275, 0.15987556, 1)

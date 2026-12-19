@@ -1,0 +1,106 @@
+[gd_scene format=3 uid="uid://ducmtorsclapr"]
+
+[ext_resource type="Script" uid="uid://c5lab807kx1he" path="res://scripts/ui/settings.gd" id="1_settings"]
+
+[node name="Settings" type="CanvasLayer" unique_id=1208354667]
+process_mode = 3
+layer = 10
+script = ExtResource("1_settings")
+
+[node name="Menu" type="Control" parent="." unique_id=713980118]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Dim" type="ColorRect" parent="Menu" unique_id=1861432782]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.6)
+
+[node name="Panel" type="PanelContainer" parent="Menu" unique_id=2118515016]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -220.0
+offset_top = -280.0
+offset_right = 220.0
+offset_bottom = 280.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="Menu/Panel" unique_id=1878905532]
+layout_mode = 2
+theme_override_constants/margin_left = 24
+theme_override_constants/margin_top = 24
+theme_override_constants/margin_right = 24
+theme_override_constants/margin_bottom = 24
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Menu/Panel/MarginContainer" unique_id=1433020684]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="SettingsLabel" type="Label" parent="Menu/Panel/MarginContainer/VBoxContainer" unique_id=689978433]
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+text = "SETTINGS"
+horizontal_alignment = 1
+
+[node name="MasterLabel" type="Label" parent="Menu/Panel/MarginContainer/VBoxContainer" unique_id=228280109]
+layout_mode = 2
+text = "MASTER VOLUME"
+
+[node name="MasterSlider" type="HSlider" parent="Menu/Panel/MarginContainer/VBoxContainer" unique_id=1979213746]
+layout_mode = 2
+size_flags_vertical = 4
+value = 100.0
+
+[node name="MusicLabel" type="Label" parent="Menu/Panel/MarginContainer/VBoxContainer" unique_id=1843453990]
+layout_mode = 2
+text = "MUSIC VOLUME"
+
+[node name="MusicSlider" type="HSlider" parent="Menu/Panel/MarginContainer/VBoxContainer" unique_id=838556817]
+layout_mode = 2
+size_flags_vertical = 4
+value = 100.0
+
+[node name="SfxLabel" type="Label" parent="Menu/Panel/MarginContainer/VBoxContainer" unique_id=1676736427]
+layout_mode = 2
+text = "SFX VOLUME"
+
+[node name="SfxSlider" type="HSlider" parent="Menu/Panel/MarginContainer/VBoxContainer" unique_id=771391615]
+layout_mode = 2
+size_flags_vertical = 4
+value = 100.0
+
+[node name="DialogueLabel" type="Label" parent="Menu/Panel/MarginContainer/VBoxContainer" unique_id=996888048]
+layout_mode = 2
+text = "DIALOGUE VOLUME"
+
+[node name="DialogueSlider" type="HSlider" parent="Menu/Panel/MarginContainer/VBoxContainer" unique_id=2081831364]
+layout_mode = 2
+size_flags_vertical = 4
+value = 100.0
+
+[node name="FullscreenToggle" type="CheckButton" parent="Menu/Panel/MarginContainer/VBoxContainer" unique_id=753149081]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "FULLSCREEN"
+
+[node name="BackButton" type="Button" parent="Menu/Panel/MarginContainer/VBoxContainer" unique_id=1813910959]
+layout_mode = 2
+text = "BACK"
+
+[node name="ExitButton" type="Button" parent="Menu/Panel/MarginContainer/VBoxContainer" unique_id=1813910960]
+layout_mode = 2
+text = "EXIT"

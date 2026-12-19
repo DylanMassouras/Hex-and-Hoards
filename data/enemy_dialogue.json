@@ -1,0 +1,22 @@
+{
+  "match_start": [
+	"So, another challenger crawls out of the woodwork.",
+    "Let's see if your tokens can save you."
+  ],
+  "damage_dealt": [
+	"Ha! That had to hurt.",
+    "Your defenses are crumbling."
+  ],
+  "damage_taken": [
+	"Lucky match. It won't happen again.",
+    "You'll pay for that."
+  ],
+  "victory": [
+	"Another victory for the hoard.",
+    "Better luck next time, challenger."
+  ],
+  "defeat": [
+	"No... my hoard...",
+    "You bested me. This time."
+  ]
+}

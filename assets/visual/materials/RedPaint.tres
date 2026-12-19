@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cru7touw41vb4"]
+
+[resource]
+resource_name = "RedPaint"
+cull_mode = 2
+vertex_color_use_as_albedo = true
+albedo_color = Color(0.65332687, 0.093874276, 0.13567308, 1)
+roughness = 0.5

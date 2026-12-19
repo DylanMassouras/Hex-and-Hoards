@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cqd0dtetikf0a"]
+
+[node name="CameraPivot" type="Node3D" unique_id=1237777449]
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1300232966]
+transform = Transform3D(1, 0, 0, 0, 0.7660445, 0.64278764, 0, -0.64278764, 0.7660445, 0, 5, 7)

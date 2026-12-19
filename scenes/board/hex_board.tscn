@@ -1,0 +1,92 @@
+[gd_scene format=3 uid="uid://dxv4i0u6qlt17"]
+
+[ext_resource type="Script" uid="uid://csgx4f2c2av2u" path="res://scripts/board/hex_board.gd" id="1_rtag1"]
+[ext_resource type="PackedScene" uid="uid://d13mqmj6kn1ld" path="res://scenes/board/hex_tile.tscn" id="2_u418f"]
+
+[node name="HexBoard" type="Node3D" unique_id=1733833542]
+script = ExtResource("1_rtag1")
+tile_scene = ExtResource("2_u418f")
+
+[node name="HexTile" parent="." unique_id=984525406 instance=ExtResource("2_u418f")]
+
+[node name="HexTile2" parent="." unique_id=2031569476 instance=ExtResource("2_u418f")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.73, 0, 0)
+q = 1
+
+[node name="HexTile3" parent="." unique_id=1052432795 instance=ExtResource("2_u418f")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.73, 0, 0)
+q = -1
+
+[node name="HexTile4" parent="." unique_id=46606315 instance=ExtResource("2_u418f")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.462, 0, 0)
+q = 2
+
+[node name="HexTile5" parent="." unique_id=957814955 instance=ExtResource("2_u418f")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.462, 0, 0)
+q = -2
+
+[node name="HexTile6" parent="." unique_id=834953765 instance=ExtResource("2_u418f")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.866, 0, 1.5)
+q = -1
+r = 1
+
+[node name="HexTile7" parent="." unique_id=1305982050 instance=ExtResource("2_u418f")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.596, 0, 1.5)
+q = -2
+r = 1
+
+[node name="HexTile8" parent="." unique_id=2143334412 instance=ExtResource("2_u418f")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.59, 0, 1.5)
+q = 1
+r = 1
+
+[node name="HexTile9" parent="." unique_id=184081899 instance=ExtResource("2_u418f")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8658979, 0, 1.5)
+r = 1
+
+[node name="HexTile10" parent="." unique_id=1582177235 instance=ExtResource("2_u418f")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 3)
+q = -1
+r = 2
+
+[node name="HexTile11" parent="." unique_id=1829564524 instance=ExtResource("2_u418f")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.73, 0, 3)
+r = 2
+
+[node name="HexTile12" parent="." unique_id=1430002164 instance=ExtResource("2_u418f")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.73, 0, 3)
+q = -2
+r = 2
+
+[node name="HexTile17" parent="." unique_id=23271065 instance=ExtResource("2_u418f")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -3)
+q = 1
+r = -2
+
+[node name="HexTile18" parent="." unique_id=538100175 instance=ExtResource("2_u418f")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.73, 0, -3)
+q = 2
+r = -2
+
+[node name="HexTile19" parent="." unique_id=1506427143 instance=ExtResource("2_u418f")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.73, 0, -3)
+r = -2
+
+[node name="HexTile13" parent="." unique_id=659647521 instance=ExtResource("2_u418f")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.866, 0, -1.5)
+r = -1
+
+[node name="HexTile14" parent="." unique_id=450743615 instance=ExtResource("2_u418f")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.596, 0, -1.5)
+q = -1
+r = -1
+
+[node name="HexTile15" parent="." unique_id=1939097953 instance=ExtResource("2_u418f")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.59, 0, -1.4978327)
+q = 2
+r = -1
+
+[node name="HexTile16" parent="." unique_id=2045533560 instance=ExtResource("2_u418f")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8658979, 0, -1.5)
+q = 1
+r = -1

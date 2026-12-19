@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cqw1oojmr5hk0"]
+
+[resource]
+resource_name = "WoodDark"
+cull_mode = 2
+vertex_color_use_as_albedo = true
+albedo_color = Color(0.34176227, 0.21241045, 0.099040516, 1)
+roughness = 0.5

@@ -1,0 +1,109 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/screen_states/instructions.gd" id="1_rules"]
+
+[node name="Instructions" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_rules")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.16, 0.09, 0.055, 1)
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 76
+theme_override_constants/margin_right = 76
+theme_override_constants/margin_top = 30
+theme_override_constants/margin_bottom = 32
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 22
+
+[node name="TitleLabel" type="Label" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.82, 0.47, 1)
+theme_override_font_sizes/font_size = 48
+text = "HOW TO PLAY"
+horizontal_alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 64
+
+[node name="Gameplay" type="RichTextLabel" parent="MarginContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_colors/default_color = Color(0.98, 0.92, 0.82, 1)
+theme_override_font_sizes/normal_font_size = 19
+theme_override_font_sizes/bold_font_size = 19
+bbcode_enabled = true
+text = "[font_size=28][color=#ffd180][b]Your goal[/b][/color][/font_size]
+Bring the CPU to zero health first. Share the board, bag and deck. Each side holds up to three cards.
+
+[font_size=28][color=#ffd180][b]On your turn[/b][/color][/font_size]
+[b]1. Draw and place.[/b] Left-drag a token from the bag onto a hex. Stack up to three tokens per hex. Only the top token counts for patterns.
+
+[b]2. Use or skip.[/b] A token offers its ability when first placed. Choose Use or Skip. Flashing hexes show legal targets. Adjacent hexes share a side.
+
+[b]3. End your turn.[/b] Finish any extra placements or abilities. Click the green End Turn button to score and pass play to the CPU.
+
+[font_size=28][color=#ffd180][b]Scoring cards[/b][/color][/font_size]
+Match the colours and shape on a card. Rotations and reflections count. Each distinct match deals the printed damage, even when matches overlap. Scored cards are discarded. Tokens stay on the board. Your hand refills at the start of your next turn.
+
+[b]Camera[/b]   Drag with the right mouse button to rotate. Scroll to zoom."
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 12
+
+[node name="Abilities" type="RichTextLabel" parent="MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_colors/default_color = Color(0.98, 0.92, 0.82, 1)
+theme_override_font_sizes/normal_font_size = 19
+theme_override_font_sizes/bold_font_size = 19
+bbcode_enabled = true
+text = "[font_size=28][color=#ffd180][b]Token abilities[/b][/color][/font_size]
+[color=#ff8171][b]Red dragon · Move Close[/b][/color] — Drag an adjacent token one hex. Move a different neighbour one hex or skip the second move.
+[color=#ffd45b][b]Yellow otter · Move Far[/b][/color] — Drag an adjacent token to any other legal hex, including the otter’s hex.
+[color=#91bbff][b]Blue hippo · Swap[/b][/color] — Click two other top tokens anywhere on the board to exchange them.
+[color=#84e5a1][b]Green fish · Extra Token[/b][/color] — Draw another token from the bag and place it.
+[color=#d9aaff][b]Purple frog · Activate Adjacent[/b][/color] — Click an adjacent token other than a frog to use its ability."
+
+[node name="Example" type="CenterContainer" parent="MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Caption" type="Label" parent="MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 19
+text = "Line up yellow, red and blue in that order to deal 3 damage."
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="BackButton" type="Button" parent="MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(200, 50)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 22
+text = "Back"

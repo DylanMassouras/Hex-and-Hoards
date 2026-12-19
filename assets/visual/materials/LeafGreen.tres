@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dttug7ft35g0f"]
+
+[resource]
+resource_name = "LeafGreen"
+cull_mode = 2
+vertex_color_use_as_albedo = true
+albedo_color = Color(0.15136795, 0.70818806, 0, 1)
+metallic = 0.248
+roughness = 0.50563633
